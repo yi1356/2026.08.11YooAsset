@@ -1,0 +1,476 @@
+{
+"Date": "2026/8/12 22:46:44",
+"UnityVersion": "2021.3.30f1c1",
+"com.unity.scriptablebuildpipeline": "1.20.2",
+"traceEvents": [
+{"name": "AssetDatabase.SaveAssets", "ph": "X", "dur": 1172.4, "tid": 1, "ts": 1638, "pid": 1}
+,{"name": "SwitchToBuildPlatform", "ph": "X", "dur": 298.300000000001, "tid": 1, "ts": 16857, "pid": 1}
+,{"name": "RebuildSpriteAtlasCache", "ph": "X", "dur": 125, "tid": 1, "ts": 17419, "pid": 1}
+,{"name": "BuildPlayerScripts", "ph": "X", "dur": 1570134.4, "tid": 1, "ts": 17620, "pid": 1}
+,{"name": "PostScriptsCallback", "ph": "X", "dur": 146.89999999996, "tid": 1, "ts": 1588061, "pid": 1}
+,{"name": "CalculateSceneDependencyData", "ph": "X", "dur": 83020.6000000001, "tid": 1, "ts": 1588329, "pid": 1, "args": {"0":"Local Cache hit count: 2, Cache Server hit count: 0"}}
+,{"name": "LoadCachedData", "ph": "X", "dur": 65217.6999999999, "tid": 1, "ts": 1594222, "pid": 1, "args": {"0":"2 items", "1":"Time spent deserializing: 64ms", "2":"Local Cache hit count: 2"}}
+,{"name": "Read and deserialize cache info", "ph": "X", "dur": 64546.4, "tid": 1, "ts": 1594874, "pid": 1}
+,{"name": "Check for changed dependencies", "ph": "X", "dur": 5409.49999999998, "tid": 1, "ts": 1659441, "pid": 1, "args": {"0":"Unchanged dependencies count: 2"}}
+,{"name": "Calculate Scene Dependencies", "ph": "X", "dur": 5553.30000000004, "tid": 1, "ts": 1665152, "pid": 1, "args": {"0":"367249c8f14b3a041b2a5c9a2b7de7a5 (cached)"}}
+,{"name": "Calculate Scene Dependencies", "ph": "X", "dur": 287.700000000086, "tid": 1, "ts": 1670707, "pid": 1, "args": {"0":"d1f972c576a5e20448964044e23ac974 (cached)"}}
+,{"name": "CalculateCustomDependencyData", "ph": "X", "dur": 1234.90000000015, "tid": 1, "ts": 1671523, "pid": 1}
+,{"name": "CalculateAssetDependencyData", "ph": "X", "dur": 100932, "tid": 1, "ts": 1672891, "pid": 1}
+,{"name": "Gathering Cache Entries to Load", "ph": "X", "dur": 45202.2999999999, "tid": 1, "ts": 1674687, "pid": 1, "args": {"0":"Local Cache hit count: 92, Cache Server hit count: 0"}}
+,{"name": "LoadCachedData", "ph": "X", "dur": 31450.9, "tid": 1, "ts": 1676860, "pid": 1, "args": {"0":"94 items", "1":"Time spent deserializing: 31ms", "2":"Local Cache hit count: 92"}}
+,{"name": "Read and deserialize cache info", "ph": "X", "dur": 31433.4999999999, "tid": 1, "ts": 1676867, "pid": 1}
+,{"name": "Check for changed dependencies", "ph": "X", "dur": 11569.7, "tid": 1, "ts": 1708312, "pid": 1, "args": {"0":"Unchanged dependencies count: 92"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 25.9000000000924, "tid": 1, "ts": 1719894, "pid": 1, "args": {"0":"93bdcaae53f95461785a8eeb8c01bc61 (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 5.20000000005894, "tid": 1, "ts": 1719921, "pid": 1, "args": {"0":"62ea8a5ca94c546f29ba6dea8f379a7b (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 4.80000000015934, "tid": 1, "ts": 1719926, "pid": 1, "args": {"0":"a6d58f54ce5934781962a4f887e834f3 (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 7.20000000001164, "tid": 1, "ts": 1719931, "pid": 1, "args": {"0":"160925a6fe2664f2a978566b819f0af0 (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 6.00000000008549, "tid": 1, "ts": 1719939, "pid": 1, "args": {"0":"3455fe69f7ddc4604b95bf9b0a1e88d7 (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 4.20000000008258, "tid": 1, "ts": 1719945, "pid": 1, "args": {"0":"7d5f7699d6d1d48e485ac71126e12061 (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 3.69999999998072, "tid": 1, "ts": 1719949, "pid": 1, "args": {"0":"9143e2b62ad50488482f9b73672fc331 (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 4.40000000003238, "tid": 1, "ts": 1719953, "pid": 1, "args": {"0":"834bfaee90a9d4e04b1e8c1ca22cc88e (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 4.70000000018445, "tid": 1, "ts": 1719958, "pid": 1, "args": {"0":"11e27c26ac87b40f0a62ec40d7261989 (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 4.99999999988177, "tid": 1, "ts": 1719963, "pid": 1, "args": {"0":"afc18fc39ade3744397c0c993b57be53 (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 3.50000000003092, "tid": 1, "ts": 1719968, "pid": 1, "args": {"0":"f4ec271e525e14ca9927a07e6a2e153d (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 4.99999999988177, "tid": 1, "ts": 1719972, "pid": 1, "args": {"0":"738bdf56857a65f479c367c7b62c4ad7 (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 2.70000000000437, "tid": 1, "ts": 1719977, "pid": 1, "args": {"0":"7b04c59dd84f14039b601e1abbe7b884 (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 2.60000000002947, "tid": 1, "ts": 1719980, "pid": 1, "args": {"0":"3dc7455402dfa462b89a4bbd513955e9 (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 2.60000000002947, "tid": 1, "ts": 1719983, "pid": 1, "args": {"0":"72e76810224064300b7d32e8322a5d12 (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 3.40000000005602, "tid": 1, "ts": 1719986, "pid": 1, "args": {"0":"a019ae3af8e864616b85773c509f5285 (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 2.50000000005457, "tid": 1, "ts": 1719990, "pid": 1, "args": {"0":"1be4472894949437694aead55c6da60f (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 2.90000000018154, "tid": 1, "ts": 1719992, "pid": 1, "args": {"0":"bf75b984df8a84987bcf3a8bf6e2862d (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 2.60000000002947, "tid": 1, "ts": 1719995, "pid": 1, "args": {"0":"63fe6ff9ab9e1433f8db4ebd940f2442 (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 2.70000000000437, "tid": 1, "ts": 1719998, "pid": 1, "args": {"0":"8e27380ee68aa4a219b4db9018e7da31 (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 3.00000000015643, "tid": 1, "ts": 1720001, "pid": 1, "args": {"0":"1b4bad6cea5a94611b21f9757fe41444 (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 2.50000000005457, "tid": 1, "ts": 1720004, "pid": 1, "args": {"0":"6e3730451fa077346abd4ac642ea71d8 (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 2.50000000005457, "tid": 1, "ts": 1720007, "pid": 1, "args": {"0":"fd3cbf51780694849b9b019b36a3938e (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 2.70000000000437, "tid": 1, "ts": 1720010, "pid": 1, "args": {"0":"1cfe02ffd0b74854ea5bcd1a3c63ac3c (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 2.50000000005457, "tid": 1, "ts": 1720013, "pid": 1, "args": {"0":"eabb37cb6d738b443b398b701a64cd88 (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 2.79999999997926, "tid": 1, "ts": 1720016, "pid": 1, "args": {"0":"3e504a46a8fcec34db3c4776530c6eb2 (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 2.79999999997926, "tid": 1, "ts": 1720019, "pid": 1, "args": {"0":"0ed73dc47f4cb38489020d05e9f02c99 (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 2.60000000002947, "tid": 1, "ts": 1720022, "pid": 1, "args": {"0":"0963e6c65b2b1f74d9f455e21901e2dc (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 2.99999999992906, "tid": 1, "ts": 1720025, "pid": 1, "args": {"0":"c58c9afddbd36d14d837fa218d772996 (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 2.50000000005457, "tid": 1, "ts": 1720028, "pid": 1, "args": {"0":"2cb5eef4d7d7bf6459dd13a3f8d90246 (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 2.50000000005457, "tid": 1, "ts": 1720031, "pid": 1, "args": {"0":"a7b030cffa2dc44478c14e49a22771c2 (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 3.30000000008113, "tid": 1, "ts": 1720034, "pid": 1, "args": {"0":"04dbc0581071c254ea6564b2ff06ff9b (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 2.99999999992906, "tid": 1, "ts": 1720037, "pid": 1, "args": {"0":"1d46a17a95a444c08830612bc1146d1d (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 2.89999999995416, "tid": 1, "ts": 1720041, "pid": 1, "args": {"0":"b0c7cf51d3fecb446ab93bf854419715 (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 2.50000000005457, "tid": 1, "ts": 1720044, "pid": 1, "args": {"0":"7e91cd9bad7babf4b975882a4b7453cb (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 2.70000000000437, "tid": 1, "ts": 1720046, "pid": 1, "args": {"0":"97b1f8b25cca2bc458cb9d6127c8d186 (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 2.70000000000437, "tid": 1, "ts": 1720049, "pid": 1, "args": {"0":"1478894bc9a1ed241b05b0862a7b8bce (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 2.70000000000437, "tid": 1, "ts": 1720052, "pid": 1, "args": {"0":"0f995b3145e0e7247a42da6cef1dbf23 (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 2.70000000000437, "tid": 1, "ts": 1720055, "pid": 1, "args": {"0":"a23eef5e20ff8cb46adf33491fc443fb (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 2.50000000005457, "tid": 1, "ts": 1720058, "pid": 1, "args": {"0":"1c89236d45255234ebd1d39657ff7e02 (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 2.60000000002947, "tid": 1, "ts": 1720061, "pid": 1, "args": {"0":"185f97f18bd603a478461ce9c08bd039 (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 2.89999999995416, "tid": 1, "ts": 1720064, "pid": 1, "args": {"0":"7b85eb4e396d005439827d83d02f2b58 (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 3.19999999987886, "tid": 1, "ts": 1720067, "pid": 1, "args": {"0":"baedbbad82997f445a8cb4da210404e0 (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 2.20000000012988, "tid": 1, "ts": 1720070, "pid": 1, "args": {"0":"ae6a7f967521769458b0913fa39caaf4 (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 2.79999999997926, "tid": 1, "ts": 1720073, "pid": 1, "args": {"0":"583ff7026dac91849b7c7b2468ba456b (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 2.40000000007967, "tid": 1, "ts": 1720076, "pid": 1, "args": {"0":"f6db5bbdfe0e9894798706814cd6b336 (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 2.40000000007967, "tid": 1, "ts": 1720078, "pid": 1, "args": {"0":"e9dd46d4f887edc45973651b8b4eb652 (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 2.70000000000437, "tid": 1, "ts": 1720081, "pid": 1, "args": {"0":"9afa958d6d8235941b9badb42aae4370 (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 2.40000000007967, "tid": 1, "ts": 1720084, "pid": 1, "args": {"0":"ba157ba55f72c424a9e88f3c029997c4 (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 2.60000000002947, "tid": 1, "ts": 1720086, "pid": 1, "args": {"0":"578af1667322bab45b652b79a40bb4fb (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 3.30000000008113, "tid": 1, "ts": 1720089, "pid": 1, "args": {"0":"6d9b42ac01f24bf4d98923573f103575 (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 2.60000000002947, "tid": 1, "ts": 1720093, "pid": 1, "args": {"0":"ecb55b3c70ac62c4594bcaa8b6f2b836 (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 2.70000000000437, "tid": 1, "ts": 1720096, "pid": 1, "args": {"0":"2768a9a4c8d289840918dcb879705893 (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 2.60000000002947, "tid": 1, "ts": 1720099, "pid": 1, "args": {"0":"836be25be3e1e8c41ae5545bc8a9a4d7 (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 3.20000000010623, "tid": 1, "ts": 1720102, "pid": 1, "args": {"0":"4c3865b2ac420cd46a9cde6ab468d016 (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 2.2999999998774, "tid": 1, "ts": 1720105, "pid": 1, "args": {"0":"7eae0d2701845a54aa570b07c55dab44 (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 2.50000000005457, "tid": 1, "ts": 1720107, "pid": 1, "args": {"0":"d5e0dc11e0b5e17458ab0712b0e8e60a (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 3.10000000013133, "tid": 1, "ts": 1720110, "pid": 1, "args": {"0":"7105c44c7102c5241b81a59e723db653 (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 3.09999999990396, "tid": 1, "ts": 1720113, "pid": 1, "args": {"0":"9ddab293e2a8af3499dac05f5fd6169c (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 2.60000000002947, "tid": 1, "ts": 1720117, "pid": 1, "args": {"0":"1e0350b97c61bfb4a91c62d756d01727 (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 2.70000000000437, "tid": 1, "ts": 1720120, "pid": 1, "args": {"0":"c547624e174de984882f0a14b4bb32e1 (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 2.50000000005457, "tid": 1, "ts": 1720123, "pid": 1, "args": {"0":"6e023ca4283b3a7469cd61d24c83048c (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 2.40000000007967, "tid": 1, "ts": 1720125, "pid": 1, "args": {"0":"6e5d026bf0652ed4380f6a66f4aa26c5 (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 3.40000000005602, "tid": 1, "ts": 1720128, "pid": 1, "args": {"0":"97b920c60e439174db7bd1bae8182029 (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 2.60000000002947, "tid": 1, "ts": 1720132, "pid": 1, "args": {"0":"373a75d260f01d94d8cbd77c0c2405f4 (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 3.69999999998072, "tid": 1, "ts": 1720134, "pid": 1, "args": {"0":"d9808401c68af274a8edfbed3d1b53c7 (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 3.19999999987886, "tid": 1, "ts": 1720138, "pid": 1, "args": {"0":"5282f20eba4d44213820e21af8481932 (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 3.20000000010623, "tid": 1, "ts": 1720142, "pid": 1, "args": {"0":"f36c72c738c55f741afcd674a0b1245f (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 2.70000000000437, "tid": 1, "ts": 1720145, "pid": 1, "args": {"0":"8940b037a9b441c4cbd3d2b446838424 (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 2.1999999999025, "tid": 1, "ts": 1720148, "pid": 1, "args": {"0":"4f688097e85071841a2c3ba165000c20 (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 2.20000000012988, "tid": 1, "ts": 1720151, "pid": 1, "args": {"0":"6db0c8354d868834abf29840037591b1 (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 2.40000000007967, "tid": 1, "ts": 1720153, "pid": 1, "args": {"0":"e1f5153da774c754aa283cf23fd64d56 (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 3.40000000005602, "tid": 1, "ts": 1720156, "pid": 1, "args": {"0":"0a3518773db16c946878fee24c0bf860 (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 2.50000000005457, "tid": 1, "ts": 1720159, "pid": 1, "args": {"0":"f3a18a747c16a9b478bead78298b8258 (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 2.50000000005457, "tid": 1, "ts": 1720163, "pid": 1, "args": {"0":"92439ca99b5183e4b9ead41e36a0db40 (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 3.60000000000582, "tid": 1, "ts": 1720165, "pid": 1, "args": {"0":"955000b4d1441470e8cbf94f483228b5 (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 2.3999999998523, "tid": 1, "ts": 1720169, "pid": 1, "args": {"0":"71646ebaae78d43aeb8b53cacdb69671 (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 13068.2000000002, "tid": 1, "ts": 1720172, "pid": 1, "args": {"0":"dffa197b1a69704408cf9e2b16162c0e (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 5444.89999999996, "tid": 1, "ts": 1733241, "pid": 1, "args": {"0":"f33f75c4ce22cf248abf851242ac4363"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 1867.39999999986, "tid": 1, "ts": 1738687, "pid": 1, "args": {"0":"79ae622f4c23c47449fc3ea70abaca51 (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 33.100000000104, "tid": 1, "ts": 1740556, "pid": 1, "args": {"0":"42476ac708102b546a90a57a41da5aac (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 27.7999999998428, "tid": 1, "ts": 1740589, "pid": 1, "args": {"0":"b76b8b216adf64f4bbdb78f7977f0310 (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 3.40000000005602, "tid": 1, "ts": 1740618, "pid": 1, "args": {"0":"dd12c3b484650fb4e8ad6463c61be1c9 (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 2.99999999992906, "tid": 1, "ts": 1740621, "pid": 1, "args": {"0":"421c063ced5a88441bf232f19be89c34 (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 1330.69999999998, "tid": 1, "ts": 1740625, "pid": 1, "args": {"0":"ff32faddc7c9b6945b69ca9dfd4b9982"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 9.99999999999091, "tid": 1, "ts": 1741957, "pid": 1, "args": {"0":"b20f139c373fa4555a05cdd0036dfa44 (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 308.600000000069, "tid": 1, "ts": 1741967, "pid": 1, "args": {"0":"ddd541edadc7b104393f8973da3a3f7f (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 32.3000000000775, "tid": 1, "ts": 1742276, "pid": 1, "args": {"0":"df03a809a6ef80c4db762c7ca7a5b76d (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 373.700000000099, "tid": 1, "ts": 1742309, "pid": 1, "args": {"0":"4a4f57d0157f22847a4ded65a053c673 (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 953.600000000051, "tid": 1, "ts": 1742683, "pid": 1, "args": {"0":"c482382f1e7052644b02887e710d6a5c (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 481.800000000021, "tid": 1, "ts": 1743638, "pid": 1, "args": {"0":"999da17edd2fbfe4496de3bbf2c182ec (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 390.800000000127, "tid": 1, "ts": 1744121, "pid": 1, "args": {"0":"2a1b1891e0f61ff498a73d9ff86c26d7 (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 4.09999999988031, "tid": 1, "ts": 1744512, "pid": 1, "args": {"0":"269b07723b31d484e85034b9691f5d05 (cached)"}}
+,{"name": "Calculate Asset Dependencies", "ph": "X", "dur": 2.90000000018154, "tid": 1, "ts": 1744517, "pid": 1, "args": {"0":"ce19ad4aed57dde42b11449845f36731 (cached)"}}
+,{"name": "Gathering Cache Entries to Save", "ph": "X", "dur": 25595.9, "tid": 1, "ts": 1744523, "pid": 1}
+,{"name": "SaveCachedData", "ph": "X", "dur": 15926.7, "tid": 1, "ts": 1754191, "pid": 1, "args": {"0":"Saving 2 infos"}}
+,{"name": "SerializingCacheInfos[2]", "ph": "X", "dur": 14729, "tid": 1, "ts": 1755384, "pid": 1}
+,{"name": "StripUnusedSpriteSources", "ph": "X", "dur": 676.800000000185, "tid": 1, "ts": 1773961, "pid": 1}
+,{"name": "CreateBuiltInShadersBundle", "ph": "X", "dur": 3195.30000000009, "tid": 1, "ts": 1774732, "pid": 1}
+,{"name": "PostDependencyCallback", "ph": "X", "dur": 152.300000000196, "tid": 1, "ts": 1778024, "pid": 1}
+,{"name": "GenerateBundlePacking", "ph": "X", "dur": 21388.7, "tid": 1, "ts": 1778269, "pid": 1}
+,{"name": "UpdateBundleObjectLayout", "ph": "X", "dur": 15380.8999999999, "tid": 1, "ts": 1799834, "pid": 1}
+,{"name": "PopulateReferencesMaps", "ph": "X", "dur": 4183.79999999979, "tid": 1, "ts": 1805255, "pid": 1}
+,{"name": "Populate Files Map", "ph": "X", "dur": 2411.39999999996, "tid": 1, "ts": 1805626, "pid": 1, "args": {"0":"Count=43"}}
+,{"name": "Populate Assets Map", "ph": "X", "dur": 2701.4, "tid": 192, "ts": 1805288, "pid": 1, "args": {"0":"Count=94"}}
+,{"name": "Populate Scenes Map", "ph": "X", "dur": 433.9, "tid": 192, "ts": 1808030, "pid": 1, "args": {"0":"Count=2"}}
+,{"name": "UpdateWriteData", "ph": "X", "dur": 4387.7, "tid": 1, "ts": 1810826, "pid": 1}
+,{"name": "GenerateBundleCommands", "ph": "X", "dur": 37582.5, "tid": 1, "ts": 1815426, "pid": 1}
+,{"name": "GenerateSubAssetPathMaps", "ph": "X", "dur": 2356.19999999994, "tid": 1, "ts": 1853141, "pid": 1}
+,{"name": "GenerateBundleMaps", "ph": "X", "dur": 4256.60000000016, "tid": 1, "ts": 1855579, "pid": 1}
+,{"name": "Temporary Map Creations", "ph": "X", "dur": 1328.8, "tid": 1, "ts": 1857007, "pid": 1}
+,{"name": "Populate BuildReferenceMaps", "ph": "X", "dur": 719.900000000052, "tid": 1, "ts": 1858337, "pid": 1}
+,{"name": "Populate BuildUsageTagSet", "ph": "X", "dur": 776.699999999892, "tid": 1, "ts": 1859059, "pid": 1}
+,{"name": "PostPackingCallback", "ph": "X", "dur": 158.099999999877, "tid": 1, "ts": 1859938, "pid": 1}
+,{"name": "WriteSerializedFiles", "ph": "X", "dur": 152310.1, "tid": 1, "ts": 1860218, "pid": 1}
+,{"name": "RunCachedOperation", "ph": "X", "dur": 150144.6, "tid": 1, "ts": 1862383, "pid": 1, "args": {"0":"Total Entries: 43, Processed: 2, Cached: 41"}}
+,{"name": "Creating Cache Entries", "ph": "X", "dur": 52145.3999999999, "tid": 1, "ts": 1862437, "pid": 1}
+,{"name": "GetCacheEntry", "ph": "X", "dur": 6720.80000000005, "tid": 1, "ts": 1862854, "pid": 1, "args": {"0":"CAB-99a89a8a48f6460486cdf16005713c94"}}
+,{"name": "Gather Objects AssetBundleWriteOperation", "ph": "X", "dur": 2434.20000000015, "tid": 1, "ts": 1863270, "pid": 1, "args": {"0":"CAB-99a89a8a48f6460486cdf16005713c94"}}
+,{"name": "Hashing Command", "ph": "X", "dur": 1145.39999999988, "tid": 1, "ts": 1865709, "pid": 1, "args": {"0":"CAB-99a89a8a48f6460486cdf16005713c94"}}
+,{"name": "Hashing UsageSet", "ph": "X", "dur": 146.89999999996, "tid": 1, "ts": 1866858, "pid": 1, "args": {"0":"CAB-99a89a8a48f6460486cdf16005713c94"}}
+,{"name": "Hashing ReferenceMap", "ph": "X", "dur": 140.800000000127, "tid": 1, "ts": 1867008, "pid": 1, "args": {"0":"CAB-99a89a8a48f6460486cdf16005713c94"}}
+,{"name": "Hashing Info", "ph": "X", "dur": 602.300000000014, "tid": 1, "ts": 1867152, "pid": 1, "args": {"0":"CAB-99a89a8a48f6460486cdf16005713c94"}}
+,{"name": "Hashing Objects", "ph": "X", "dur": 533.699999999953, "tid": 1, "ts": 1867757, "pid": 1, "args": {"0":"CAB-99a89a8a48f6460486cdf16005713c94"}}
+,{"name": "GetCacheEntry", "ph": "X", "dur": 682.500000000118, "tid": 1, "ts": 1869576, "pid": 1, "args": {"0":"CAB-e1c88fae2fbc3250f912e12d6eff6c08"}}
+,{"name": "Gather Objects AssetBundleWriteOperation", "ph": "X", "dur": 278.099999999995, "tid": 1, "ts": 1869601, "pid": 1, "args": {"0":"CAB-e1c88fae2fbc3250f912e12d6eff6c08"}}
+,{"name": "Hashing Command", "ph": "X", "dur": 75.800000000072, "tid": 1, "ts": 1869880, "pid": 1, "args": {"0":"CAB-e1c88fae2fbc3250f912e12d6eff6c08"}}
+,{"name": "Hashing UsageSet", "ph": "X", "dur": 2.40000000007967, "tid": 1, "ts": 1869957, "pid": 1, "args": {"0":"CAB-e1c88fae2fbc3250f912e12d6eff6c08"}}
+,{"name": "Hashing ReferenceMap", "ph": "X", "dur": 4.50000000000728, "tid": 1, "ts": 1869960, "pid": 1, "args": {"0":"CAB-e1c88fae2fbc3250f912e12d6eff6c08"}}
+,{"name": "Hashing Info", "ph": "X", "dur": 46.9999999997981, "tid": 1, "ts": 1869964, "pid": 1, "args": {"0":"CAB-e1c88fae2fbc3250f912e12d6eff6c08"}}
+,{"name": "Hashing Objects", "ph": "X", "dur": 179.499999999962, "tid": 1, "ts": 1870012, "pid": 1, "args": {"0":"CAB-e1c88fae2fbc3250f912e12d6eff6c08"}}
+,{"name": "GetCacheEntry", "ph": "X", "dur": 1259.19999999996, "tid": 1, "ts": 1870261, "pid": 1, "args": {"0":"CAB-933421305c6916b6956f04a3a70a335b"}}
+,{"name": "Gather Objects AssetBundleWriteOperation", "ph": "X", "dur": 646.400000000085, "tid": 1, "ts": 1870281, "pid": 1, "args": {"0":"CAB-933421305c6916b6956f04a3a70a335b"}}
+,{"name": "Hashing Command", "ph": "X", "dur": 129.599999999982, "tid": 1, "ts": 1870928, "pid": 1, "args": {"0":"CAB-933421305c6916b6956f04a3a70a335b"}}
+,{"name": "Hashing UsageSet", "ph": "X", "dur": 1.80000000000291, "tid": 1, "ts": 1871058, "pid": 1, "args": {"0":"CAB-933421305c6916b6956f04a3a70a335b"}}
+,{"name": "Hashing ReferenceMap", "ph": "X", "dur": 4.99999999988177, "tid": 1, "ts": 1871061, "pid": 1, "args": {"0":"CAB-933421305c6916b6956f04a3a70a335b"}}
+,{"name": "Hashing Info", "ph": "X", "dur": 78.2000000001517, "tid": 1, "ts": 1871066, "pid": 1, "args": {"0":"CAB-933421305c6916b6956f04a3a70a335b"}}
+,{"name": "Hashing Objects", "ph": "X", "dur": 311.800000000176, "tid": 1, "ts": 1871144, "pid": 1, "args": {"0":"CAB-933421305c6916b6956f04a3a70a335b"}}
+,{"name": "GetCacheEntry", "ph": "X", "dur": 2281.3000000001, "tid": 1, "ts": 1871521, "pid": 1, "args": {"0":"CAB-7babfc337021b72a87e91f853314b842"}}
+,{"name": "Gather Objects AssetBundleWriteOperation", "ph": "X", "dur": 1045.59999999992, "tid": 1, "ts": 1871542, "pid": 1, "args": {"0":"CAB-7babfc337021b72a87e91f853314b842"}}
+,{"name": "Hashing Command", "ph": "X", "dur": 277.100000000019, "tid": 1, "ts": 1872589, "pid": 1, "args": {"0":"CAB-7babfc337021b72a87e91f853314b842"}}
+,{"name": "Hashing UsageSet", "ph": "X", "dur": 2.79999999997926, "tid": 1, "ts": 1872867, "pid": 1, "args": {"0":"CAB-7babfc337021b72a87e91f853314b842"}}
+,{"name": "Hashing ReferenceMap", "ph": "X", "dur": 6.70000000013715, "tid": 1, "ts": 1872870, "pid": 1, "args": {"0":"CAB-7babfc337021b72a87e91f853314b842"}}
+,{"name": "Hashing Info", "ph": "X", "dur": 171.399999999949, "tid": 1, "ts": 1872877, "pid": 1, "args": {"0":"CAB-7babfc337021b72a87e91f853314b842"}}
+,{"name": "Hashing Objects", "ph": "X", "dur": 583.699999999908, "tid": 1, "ts": 1873049, "pid": 1, "args": {"0":"CAB-7babfc337021b72a87e91f853314b842"}}
+,{"name": "GetCacheEntry", "ph": "X", "dur": 5050.40000000008, "tid": 1, "ts": 1873804, "pid": 1, "args": {"0":"CAB-36bcbef937f1d06c7ea749a55deb68b2"}}
+,{"name": "Gather Objects AssetBundleWriteOperation", "ph": "X", "dur": 1220.80000000005, "tid": 1, "ts": 1873825, "pid": 1, "args": {"0":"CAB-36bcbef937f1d06c7ea749a55deb68b2"}}
+,{"name": "Hashing Command", "ph": "X", "dur": 270.800000000008, "tid": 1, "ts": 1875047, "pid": 1, "args": {"0":"CAB-36bcbef937f1d06c7ea749a55deb68b2"}}
+,{"name": "Hashing UsageSet", "ph": "X", "dur": 2.2999999998774, "tid": 1, "ts": 1875319, "pid": 1, "args": {"0":"CAB-36bcbef937f1d06c7ea749a55deb68b2"}}
+,{"name": "Hashing ReferenceMap", "ph": "X", "dur": 6.69999999990978, "tid": 1, "ts": 1875321, "pid": 1, "args": {"0":"CAB-36bcbef937f1d06c7ea749a55deb68b2"}}
+,{"name": "Hashing Info", "ph": "X", "dur": 173.999999999978, "tid": 1, "ts": 1875328, "pid": 1, "args": {"0":"CAB-36bcbef937f1d06c7ea749a55deb68b2"}}
+,{"name": "Hashing Objects", "ph": "X", "dur": 660.499999999956, "tid": 1, "ts": 1875503, "pid": 1, "args": {"0":"CAB-36bcbef937f1d06c7ea749a55deb68b2"}}
+,{"name": "GetCacheEntry", "ph": "X", "dur": 1045.3, "tid": 1, "ts": 1878858, "pid": 1, "args": {"0":"CAB-1eb7f48602a3ca6194550f97a9bafc7d"}}
+,{"name": "Gather Objects AssetBundleWriteOperation", "ph": "X", "dur": 547.000000000025, "tid": 1, "ts": 1878882, "pid": 1, "args": {"0":"CAB-1eb7f48602a3ca6194550f97a9bafc7d"}}
+,{"name": "Hashing Command", "ph": "X", "dur": 76.2999999999465, "tid": 1, "ts": 1879431, "pid": 1, "args": {"0":"CAB-1eb7f48602a3ca6194550f97a9bafc7d"}}
+,{"name": "Hashing UsageSet", "ph": "X", "dur": 2.79999999997926, "tid": 1, "ts": 1879507, "pid": 1, "args": {"0":"CAB-1eb7f48602a3ca6194550f97a9bafc7d"}}
+,{"name": "Hashing ReferenceMap", "ph": "X", "dur": 4.40000000003238, "tid": 1, "ts": 1879510, "pid": 1, "args": {"0":"CAB-1eb7f48602a3ca6194550f97a9bafc7d"}}
+,{"name": "Hashing Info", "ph": "X", "dur": 49.9999999999545, "tid": 1, "ts": 1879515, "pid": 1, "args": {"0":"CAB-1eb7f48602a3ca6194550f97a9bafc7d"}}
+,{"name": "Hashing Objects", "ph": "X", "dur": 270.400000000109, "tid": 1, "ts": 1879566, "pid": 1, "args": {"0":"CAB-1eb7f48602a3ca6194550f97a9bafc7d"}}
+,{"name": "GetCacheEntry", "ph": "X", "dur": 867.499999999836, "tid": 1, "ts": 1879905, "pid": 1, "args": {"0":"CAB-358086b65b09603d92f7616736edac96"}}
+,{"name": "Gather Objects AssetBundleWriteOperation", "ph": "X", "dur": 411.200000000008, "tid": 1, "ts": 1879925, "pid": 1, "args": {"0":"CAB-358086b65b09603d92f7616736edac96"}}
+,{"name": "Hashing Command", "ph": "X", "dur": 75.6999999998698, "tid": 1, "ts": 1880337, "pid": 1, "args": {"0":"CAB-358086b65b09603d92f7616736edac96"}}
+,{"name": "Hashing UsageSet", "ph": "X", "dur": 2.30000000010477, "tid": 1, "ts": 1880413, "pid": 1, "args": {"0":"CAB-358086b65b09603d92f7616736edac96"}}
+,{"name": "Hashing ReferenceMap", "ph": "X", "dur": 4.40000000003238, "tid": 1, "ts": 1880416, "pid": 1, "args": {"0":"CAB-358086b65b09603d92f7616736edac96"}}
+,{"name": "Hashing Info", "ph": "X", "dur": 49.0999999999531, "tid": 1, "ts": 1880421, "pid": 1, "args": {"0":"CAB-358086b65b09603d92f7616736edac96"}}
+,{"name": "Hashing Objects", "ph": "X", "dur": 236.699999999928, "tid": 1, "ts": 1880471, "pid": 1, "args": {"0":"CAB-358086b65b09603d92f7616736edac96"}}
+,{"name": "GetCacheEntry", "ph": "X", "dur": 856.999999999971, "tid": 1, "ts": 1880774, "pid": 1, "args": {"0":"CAB-2c3dcf6d1e5d9a643841fdc434573313"}}
+,{"name": "Gather Objects AssetBundleWriteOperation", "ph": "X", "dur": 398.699999999963, "tid": 1, "ts": 1880795, "pid": 1, "args": {"0":"CAB-2c3dcf6d1e5d9a643841fdc434573313"}}
+,{"name": "Hashing Command", "ph": "X", "dur": 73.6999999999171, "tid": 1, "ts": 1881194, "pid": 1, "args": {"0":"CAB-2c3dcf6d1e5d9a643841fdc434573313"}}
+,{"name": "Hashing UsageSet", "ph": "X", "dur": 2.1999999999025, "tid": 1, "ts": 1881269, "pid": 1, "args": {"0":"CAB-2c3dcf6d1e5d9a643841fdc434573313"}}
+,{"name": "Hashing ReferenceMap", "ph": "X", "dur": 4.50000000000728, "tid": 1, "ts": 1881271, "pid": 1, "args": {"0":"CAB-2c3dcf6d1e5d9a643841fdc434573313"}}
+,{"name": "Hashing Info", "ph": "X", "dur": 49.6000000000549, "tid": 1, "ts": 1881277, "pid": 1, "args": {"0":"CAB-2c3dcf6d1e5d9a643841fdc434573313"}}
+,{"name": "Hashing Objects", "ph": "X", "dur": 238.399999999956, "tid": 1, "ts": 1881327, "pid": 1, "args": {"0":"CAB-2c3dcf6d1e5d9a643841fdc434573313"}}
+,{"name": "GetCacheEntry", "ph": "X", "dur": 910.499999999956, "tid": 1, "ts": 1881632, "pid": 1, "args": {"0":"CAB-f37b9544bf57cf93822ea2c1dace3ad1"}}
+,{"name": "Gather Objects AssetBundleWriteOperation", "ph": "X", "dur": 456.200000000081, "tid": 1, "ts": 1881653, "pid": 1, "args": {"0":"CAB-f37b9544bf57cf93822ea2c1dace3ad1"}}
+,{"name": "Hashing Command", "ph": "X", "dur": 76.3999999999214, "tid": 1, "ts": 1882111, "pid": 1, "args": {"0":"CAB-f37b9544bf57cf93822ea2c1dace3ad1"}}
+,{"name": "Hashing UsageSet", "ph": "X", "dur": 2.30000000010477, "tid": 1, "ts": 1882188, "pid": 1, "args": {"0":"CAB-f37b9544bf57cf93822ea2c1dace3ad1"}}
+,{"name": "Hashing ReferenceMap", "ph": "X", "dur": 3.99999999990541, "tid": 1, "ts": 1882190, "pid": 1, "args": {"0":"CAB-f37b9544bf57cf93822ea2c1dace3ad1"}}
+,{"name": "Hashing Info", "ph": "X", "dur": 46.4999999999236, "tid": 1, "ts": 1882194, "pid": 1, "args": {"0":"CAB-f37b9544bf57cf93822ea2c1dace3ad1"}}
+,{"name": "Hashing Objects", "ph": "X", "dur": 237.800000000107, "tid": 1, "ts": 1882241, "pid": 1, "args": {"0":"CAB-f37b9544bf57cf93822ea2c1dace3ad1"}}
+,{"name": "GetCacheEntry", "ph": "X", "dur": 1657.90000000015, "tid": 1, "ts": 1882544, "pid": 1, "args": {"0":"CAB-3f1e97b3fa8d6590ec43404979412348"}}
+,{"name": "Gather Objects AssetBundleWriteOperation", "ph": "X", "dur": 998.800000000074, "tid": 1, "ts": 1882563, "pid": 1, "args": {"0":"CAB-3f1e97b3fa8d6590ec43404979412348"}}
+,{"name": "Hashing Command", "ph": "X", "dur": 118.30000000009, "tid": 1, "ts": 1883563, "pid": 1, "args": {"0":"CAB-3f1e97b3fa8d6590ec43404979412348"}}
+,{"name": "Hashing UsageSet", "ph": "X", "dur": 2.1999999999025, "tid": 1, "ts": 1883682, "pid": 1, "args": {"0":"CAB-3f1e97b3fa8d6590ec43404979412348"}}
+,{"name": "Hashing ReferenceMap", "ph": "X", "dur": 5.69999999993342, "tid": 1, "ts": 1883684, "pid": 1, "args": {"0":"CAB-3f1e97b3fa8d6590ec43404979412348"}}
+,{"name": "Hashing Info", "ph": "X", "dur": 80.9000000001561, "tid": 1, "ts": 1883691, "pid": 1, "args": {"0":"CAB-3f1e97b3fa8d6590ec43404979412348"}}
+,{"name": "Hashing Objects", "ph": "X", "dur": 365.800000000036, "tid": 1, "ts": 1883772, "pid": 1, "args": {"0":"CAB-3f1e97b3fa8d6590ec43404979412348"}}
+,{"name": "GetCacheEntry", "ph": "X", "dur": 863.500000000158, "tid": 1, "ts": 1884203, "pid": 1, "args": {"0":"CAB-e39d8b97bfdf5720740f0d5510be7ddf"}}
+,{"name": "Gather Objects AssetBundleWriteOperation", "ph": "X", "dur": 413.800000000037, "tid": 1, "ts": 1884225, "pid": 1, "args": {"0":"CAB-e39d8b97bfdf5720740f0d5510be7ddf"}}
+,{"name": "Hashing Command", "ph": "X", "dur": 75.5999999998949, "tid": 1, "ts": 1884639, "pid": 1, "args": {"0":"CAB-e39d8b97bfdf5720740f0d5510be7ddf"}}
+,{"name": "Hashing UsageSet", "ph": "X", "dur": 2.2999999998774, "tid": 1, "ts": 1884716, "pid": 1, "args": {"0":"CAB-e39d8b97bfdf5720740f0d5510be7ddf"}}
+,{"name": "Hashing ReferenceMap", "ph": "X", "dur": 3.99999999990541, "tid": 1, "ts": 1884718, "pid": 1, "args": {"0":"CAB-e39d8b97bfdf5720740f0d5510be7ddf"}}
+,{"name": "Hashing Info", "ph": "X", "dur": 47.5000000001273, "tid": 1, "ts": 1884722, "pid": 1, "args": {"0":"CAB-e39d8b97bfdf5720740f0d5510be7ddf"}}
+,{"name": "Hashing Objects", "ph": "X", "dur": 234.300000000076, "tid": 1, "ts": 1884770, "pid": 1, "args": {"0":"CAB-e39d8b97bfdf5720740f0d5510be7ddf"}}
+,{"name": "GetCacheEntry", "ph": "X", "dur": 1733.10000000015, "tid": 1, "ts": 1885069, "pid": 1, "args": {"0":"CAB-b70b762b5a255ba86668aa64b044844e"}}
+,{"name": "Gather Objects AssetBundleWriteOperation", "ph": "X", "dur": 993.799999999965, "tid": 1, "ts": 1885089, "pid": 1, "args": {"0":"CAB-b70b762b5a255ba86668aa64b044844e"}}
+,{"name": "Hashing Command", "ph": "X", "dur": 141.200000000026, "tid": 1, "ts": 1886084, "pid": 1, "args": {"0":"CAB-b70b762b5a255ba86668aa64b044844e"}}
+,{"name": "Hashing UsageSet", "ph": "X", "dur": 2.50000000005457, "tid": 1, "ts": 1886226, "pid": 1, "args": {"0":"CAB-b70b762b5a255ba86668aa64b044844e"}}
+,{"name": "Hashing ReferenceMap", "ph": "X", "dur": 6.80000000011205, "tid": 1, "ts": 1886229, "pid": 1, "args": {"0":"CAB-b70b762b5a255ba86668aa64b044844e"}}
+,{"name": "Hashing Info", "ph": "X", "dur": 97.6000000000568, "tid": 1, "ts": 1886236, "pid": 1, "args": {"0":"CAB-b70b762b5a255ba86668aa64b044844e"}}
+,{"name": "Hashing Objects", "ph": "X", "dur": 404.800000000023, "tid": 1, "ts": 1886334, "pid": 1, "args": {"0":"CAB-b70b762b5a255ba86668aa64b044844e"}}
+,{"name": "GetCacheEntry", "ph": "X", "dur": 207.400000000007, "tid": 1, "ts": 1886804, "pid": 1, "args": {"0":"CAB-5757422094139a2388013989f45fd1d9"}}
+,{"name": "Gather Objects AssetBundleWriteOperation", "ph": "X", "dur": 41.9999999999163, "tid": 1, "ts": 1886824, "pid": 1, "args": {"0":"CAB-5757422094139a2388013989f45fd1d9"}}
+,{"name": "Hashing Command", "ph": "X", "dur": 19.1999999999553, "tid": 1, "ts": 1886867, "pid": 1, "args": {"0":"CAB-5757422094139a2388013989f45fd1d9"}}
+,{"name": "Hashing UsageSet", "ph": "X", "dur": 2.0999999999276, "tid": 1, "ts": 1886887, "pid": 1, "args": {"0":"CAB-5757422094139a2388013989f45fd1d9"}}
+,{"name": "Hashing ReferenceMap", "ph": "X", "dur": 2.70000000000437, "tid": 1, "ts": 1886889, "pid": 1, "args": {"0":"CAB-5757422094139a2388013989f45fd1d9"}}
+,{"name": "Hashing Info", "ph": "X", "dur": 15.7999999998992, "tid": 1, "ts": 1886892, "pid": 1, "args": {"0":"CAB-5757422094139a2388013989f45fd1d9"}}
+,{"name": "Hashing Objects", "ph": "X", "dur": 41.6000000000167, "tid": 1, "ts": 1886908, "pid": 1, "args": {"0":"CAB-5757422094139a2388013989f45fd1d9"}}
+,{"name": "GetCacheEntry", "ph": "X", "dur": 207.100000000082, "tid": 1, "ts": 1887013, "pid": 1, "args": {"0":"CAB-d216c183bf50e87e488f963de8b6fa41"}}
+,{"name": "Gather Objects AssetBundleWriteOperation", "ph": "X", "dur": 40.5000000000655, "tid": 1, "ts": 1887034, "pid": 1, "args": {"0":"CAB-d216c183bf50e87e488f963de8b6fa41"}}
+,{"name": "Hashing Command", "ph": "X", "dur": 19.0000000000055, "tid": 1, "ts": 1887075, "pid": 1, "args": {"0":"CAB-d216c183bf50e87e488f963de8b6fa41"}}
+,{"name": "Hashing UsageSet", "ph": "X", "dur": 1.70000000002801, "tid": 1, "ts": 1887095, "pid": 1, "args": {"0":"CAB-d216c183bf50e87e488f963de8b6fa41"}}
+,{"name": "Hashing ReferenceMap", "ph": "X", "dur": 2.80000000020664, "tid": 1, "ts": 1887097, "pid": 1, "args": {"0":"CAB-d216c183bf50e87e488f963de8b6fa41"}}
+,{"name": "Hashing Info", "ph": "X", "dur": 14.7999999999229, "tid": 1, "ts": 1887100, "pid": 1, "args": {"0":"CAB-d216c183bf50e87e488f963de8b6fa41"}}
+,{"name": "Hashing Objects", "ph": "X", "dur": 41.8999999999414, "tid": 1, "ts": 1887115, "pid": 1, "args": {"0":"CAB-d216c183bf50e87e488f963de8b6fa41"}}
+,{"name": "GetCacheEntry", "ph": "X", "dur": 205.200000000104, "tid": 1, "ts": 1887222, "pid": 1, "args": {"0":"CAB-b05c29bd14b1f2557d3de6106b311c47"}}
+,{"name": "Gather Objects AssetBundleWriteOperation", "ph": "X", "dur": 40.2000000001408, "tid": 1, "ts": 1887243, "pid": 1, "args": {"0":"CAB-b05c29bd14b1f2557d3de6106b311c47"}}
+,{"name": "Hashing Command", "ph": "X", "dur": 19.0999999999804, "tid": 1, "ts": 1887284, "pid": 1, "args": {"0":"CAB-b05c29bd14b1f2557d3de6106b311c47"}}
+,{"name": "Hashing UsageSet", "ph": "X", "dur": 2.10000000015498, "tid": 1, "ts": 1887304, "pid": 1, "args": {"0":"CAB-b05c29bd14b1f2557d3de6106b311c47"}}
+,{"name": "Hashing ReferenceMap", "ph": "X", "dur": 2.50000000005457, "tid": 1, "ts": 1887306, "pid": 1, "args": {"0":"CAB-b05c29bd14b1f2557d3de6106b311c47"}}
+,{"name": "Hashing Info", "ph": "X", "dur": 14.9000000001251, "tid": 1, "ts": 1887309, "pid": 1, "args": {"0":"CAB-b05c29bd14b1f2557d3de6106b311c47"}}
+,{"name": "Hashing Objects", "ph": "X", "dur": 40.7000000000153, "tid": 1, "ts": 1887325, "pid": 1, "args": {"0":"CAB-b05c29bd14b1f2557d3de6106b311c47"}}
+,{"name": "GetCacheEntry", "ph": "X", "dur": 205.600000000004, "tid": 1, "ts": 1887428, "pid": 1, "args": {"0":"CAB-70e4931be069b73993653f2a9eb6207d"}}
+,{"name": "Gather Objects AssetBundleWriteOperation", "ph": "X", "dur": 40.4000000000906, "tid": 1, "ts": 1887448, "pid": 1, "args": {"0":"CAB-70e4931be069b73993653f2a9eb6207d"}}
+,{"name": "Hashing Command", "ph": "X", "dur": 18.7999999998283, "tid": 1, "ts": 1887489, "pid": 1, "args": {"0":"CAB-70e4931be069b73993653f2a9eb6207d"}}
+,{"name": "Hashing UsageSet", "ph": "X", "dur": 2.0999999999276, "tid": 1, "ts": 1887508, "pid": 1, "args": {"0":"CAB-70e4931be069b73993653f2a9eb6207d"}}
+,{"name": "Hashing ReferenceMap", "ph": "X", "dur": 2.70000000000437, "tid": 1, "ts": 1887511, "pid": 1, "args": {"0":"CAB-70e4931be069b73993653f2a9eb6207d"}}
+,{"name": "Hashing Info", "ph": "X", "dur": 14.8999999998978, "tid": 1, "ts": 1887514, "pid": 1, "args": {"0":"CAB-70e4931be069b73993653f2a9eb6207d"}}
+,{"name": "Hashing Objects", "ph": "X", "dur": 41.5000000000418, "tid": 1, "ts": 1887529, "pid": 1, "args": {"0":"CAB-70e4931be069b73993653f2a9eb6207d"}}
+,{"name": "GetCacheEntry", "ph": "X", "dur": 205.400000000054, "tid": 1, "ts": 1887635, "pid": 1, "args": {"0":"CAB-fd9e7d4ae2b848fe216ca9d4293f7d2f"}}
+,{"name": "Gather Objects AssetBundleWriteOperation", "ph": "X", "dur": 39.2000000001644, "tid": 1, "ts": 1887657, "pid": 1, "args": {"0":"CAB-fd9e7d4ae2b848fe216ca9d4293f7d2f"}}
+,{"name": "Hashing Command", "ph": "X", "dur": 18.3999999999287, "tid": 1, "ts": 1887697, "pid": 1, "args": {"0":"CAB-fd9e7d4ae2b848fe216ca9d4293f7d2f"}}
+,{"name": "Hashing UsageSet", "ph": "X", "dur": 2.0999999999276, "tid": 1, "ts": 1887716, "pid": 1, "args": {"0":"CAB-fd9e7d4ae2b848fe216ca9d4293f7d2f"}}
+,{"name": "Hashing ReferenceMap", "ph": "X", "dur": 2.70000000000437, "tid": 1, "ts": 1887719, "pid": 1, "args": {"0":"CAB-fd9e7d4ae2b848fe216ca9d4293f7d2f"}}
+,{"name": "Hashing Info", "ph": "X", "dur": 15.5999999999494, "tid": 1, "ts": 1887722, "pid": 1, "args": {"0":"CAB-fd9e7d4ae2b848fe216ca9d4293f7d2f"}}
+,{"name": "Hashing Objects", "ph": "X", "dur": 40.7999999999902, "tid": 1, "ts": 1887738, "pid": 1, "args": {"0":"CAB-fd9e7d4ae2b848fe216ca9d4293f7d2f"}}
+,{"name": "GetCacheEntry", "ph": "X", "dur": 202.70000000005, "tid": 1, "ts": 1887843, "pid": 1, "args": {"0":"CAB-fb47ea199fb0f038344c4c8fd9726f44"}}
+,{"name": "Gather Objects AssetBundleWriteOperation", "ph": "X", "dur": 39.1000000001895, "tid": 1, "ts": 1887862, "pid": 1, "args": {"0":"CAB-fb47ea199fb0f038344c4c8fd9726f44"}}
+,{"name": "Hashing Command", "ph": "X", "dur": 18.1999999999789, "tid": 1, "ts": 1887902, "pid": 1, "args": {"0":"CAB-fb47ea199fb0f038344c4c8fd9726f44"}}
+,{"name": "Hashing UsageSet", "ph": "X", "dur": 2.10000000015498, "tid": 1, "ts": 1887921, "pid": 1, "args": {"0":"CAB-fb47ea199fb0f038344c4c8fd9726f44"}}
+,{"name": "Hashing ReferenceMap", "ph": "X", "dur": 2.60000000002947, "tid": 1, "ts": 1887923, "pid": 1, "args": {"0":"CAB-fb47ea199fb0f038344c4c8fd9726f44"}}
+,{"name": "Hashing Info", "ph": "X", "dur": 14.8999999998978, "tid": 1, "ts": 1887926, "pid": 1, "args": {"0":"CAB-fb47ea199fb0f038344c4c8fd9726f44"}}
+,{"name": "Hashing Objects", "ph": "X", "dur": 41.4000000000669, "tid": 1, "ts": 1887941, "pid": 1, "args": {"0":"CAB-fb47ea199fb0f038344c4c8fd9726f44"}}
+,{"name": "GetCacheEntry", "ph": "X", "dur": 1276.49999999994, "tid": 1, "ts": 1888047, "pid": 1, "args": {"0":"CAB-cf43f9c1d6e67d9314d376250b62b894"}}
+,{"name": "Gather Objects AssetBundleWriteOperation", "ph": "X", "dur": 468.699999999899, "tid": 1, "ts": 1888066, "pid": 1, "args": {"0":"CAB-cf43f9c1d6e67d9314d376250b62b894"}}
+,{"name": "Hashing Command", "ph": "X", "dur": 176.000000000158, "tid": 1, "ts": 1888536, "pid": 1, "args": {"0":"CAB-cf43f9c1d6e67d9314d376250b62b894"}}
+,{"name": "Hashing UsageSet", "ph": "X", "dur": 2.40000000007967, "tid": 1, "ts": 1888713, "pid": 1, "args": {"0":"CAB-cf43f9c1d6e67d9314d376250b62b894"}}
+,{"name": "Hashing ReferenceMap", "ph": "X", "dur": 4.89999999990687, "tid": 1, "ts": 1888716, "pid": 1, "args": {"0":"CAB-cf43f9c1d6e67d9314d376250b62b894"}}
+,{"name": "Hashing Info", "ph": "X", "dur": 248.399999999947, "tid": 1, "ts": 1888721, "pid": 1, "args": {"0":"CAB-cf43f9c1d6e67d9314d376250b62b894"}}
+,{"name": "Hashing Objects", "ph": "X", "dur": 290.899999999965, "tid": 1, "ts": 1888970, "pid": 1, "args": {"0":"CAB-cf43f9c1d6e67d9314d376250b62b894"}}
+,{"name": "GetCacheEntry", "ph": "X", "dur": 214.999999999918, "tid": 1, "ts": 1889325, "pid": 1, "args": {"0":"CAB-5b7a01e3898e3da0b9ca10446f46af7b"}}
+,{"name": "Gather Objects AssetBundleWriteOperation", "ph": "X", "dur": 41.5000000000418, "tid": 1, "ts": 1889345, "pid": 1, "args": {"0":"CAB-5b7a01e3898e3da0b9ca10446f46af7b"}}
+,{"name": "Hashing Command", "ph": "X", "dur": 18.9000000000306, "tid": 1, "ts": 1889388, "pid": 1, "args": {"0":"CAB-5b7a01e3898e3da0b9ca10446f46af7b"}}
+,{"name": "Hashing UsageSet", "ph": "X", "dur": 2.10000000015498, "tid": 1, "ts": 1889407, "pid": 1, "args": {"0":"CAB-5b7a01e3898e3da0b9ca10446f46af7b"}}
+,{"name": "Hashing ReferenceMap", "ph": "X", "dur": 3.30000000008113, "tid": 1, "ts": 1889410, "pid": 1, "args": {"0":"CAB-5b7a01e3898e3da0b9ca10446f46af7b"}}
+,{"name": "Hashing Info", "ph": "X", "dur": 23.5000000000127, "tid": 1, "ts": 1889413, "pid": 1, "args": {"0":"CAB-5b7a01e3898e3da0b9ca10446f46af7b"}}
+,{"name": "Hashing Objects", "ph": "X", "dur": 41.5000000000418, "tid": 1, "ts": 1889437, "pid": 1, "args": {"0":"CAB-5b7a01e3898e3da0b9ca10446f46af7b"}}
+,{"name": "GetCacheEntry", "ph": "X", "dur": 821.299999999837, "tid": 1, "ts": 1889541, "pid": 1, "args": {"0":"CAB-7c98a18c09685384e5f7bdedd702e91b"}}
+,{"name": "Gather Objects AssetBundleWriteOperation", "ph": "X", "dur": 380.499999999984, "tid": 1, "ts": 1889562, "pid": 1, "args": {"0":"CAB-7c98a18c09685384e5f7bdedd702e91b"}}
+,{"name": "Hashing Command", "ph": "X", "dur": 63.7000000001535, "tid": 1, "ts": 1889943, "pid": 1, "args": {"0":"CAB-7c98a18c09685384e5f7bdedd702e91b"}}
+,{"name": "Hashing UsageSet", "ph": "X", "dur": 3.30000000008113, "tid": 1, "ts": 1890008, "pid": 1, "args": {"0":"CAB-7c98a18c09685384e5f7bdedd702e91b"}}
+,{"name": "Hashing ReferenceMap", "ph": "X", "dur": 4.59999999998217, "tid": 1, "ts": 1890011, "pid": 1, "args": {"0":"CAB-7c98a18c09685384e5f7bdedd702e91b"}}
+,{"name": "Hashing Info", "ph": "X", "dur": 83.5999999999331, "tid": 1, "ts": 1890016, "pid": 1, "args": {"0":"CAB-7c98a18c09685384e5f7bdedd702e91b"}}
+,{"name": "Hashing Objects", "ph": "X", "dur": 198.699999999917, "tid": 1, "ts": 1890100, "pid": 1, "args": {"0":"CAB-7c98a18c09685384e5f7bdedd702e91b"}}
+,{"name": "GetCacheEntry", "ph": "X", "dur": 212.299999999914, "tid": 1, "ts": 1890364, "pid": 1, "args": {"0":"CAB-96375a5796fd0cebb142af91c59b757c"}}
+,{"name": "Gather Objects AssetBundleWriteOperation", "ph": "X", "dur": 39.5000000000891, "tid": 1, "ts": 1890384, "pid": 1, "args": {"0":"CAB-96375a5796fd0cebb142af91c59b757c"}}
+,{"name": "Hashing Command", "ph": "X", "dur": 20.3999999998814, "tid": 1, "ts": 1890425, "pid": 1, "args": {"0":"CAB-96375a5796fd0cebb142af91c59b757c"}}
+,{"name": "Hashing UsageSet", "ph": "X", "dur": 1.99999999995271, "tid": 1, "ts": 1890446, "pid": 1, "args": {"0":"CAB-96375a5796fd0cebb142af91c59b757c"}}
+,{"name": "Hashing ReferenceMap", "ph": "X", "dur": 3.29999999985375, "tid": 1, "ts": 1890448, "pid": 1, "args": {"0":"CAB-96375a5796fd0cebb142af91c59b757c"}}
+,{"name": "Hashing Info", "ph": "X", "dur": 22.2999999998592, "tid": 1, "ts": 1890452, "pid": 1, "args": {"0":"CAB-96375a5796fd0cebb142af91c59b757c"}}
+,{"name": "Hashing Objects", "ph": "X", "dur": 41.9999999999163, "tid": 1, "ts": 1890474, "pid": 1, "args": {"0":"CAB-96375a5796fd0cebb142af91c59b757c"}}
+,{"name": "GetCacheEntry", "ph": "X", "dur": 764.799999999923, "tid": 1, "ts": 1890578, "pid": 1, "args": {"0":"CAB-fcd86d6471d070555be81ab96d831fd2"}}
+,{"name": "Gather Objects AssetBundleWriteOperation", "ph": "X", "dur": 325.900000000047, "tid": 1, "ts": 1890601, "pid": 1, "args": {"0":"CAB-fcd86d6471d070555be81ab96d831fd2"}}
+,{"name": "Hashing Command", "ph": "X", "dur": 61.5000000000236, "tid": 1, "ts": 1890928, "pid": 1, "args": {"0":"CAB-fcd86d6471d070555be81ab96d831fd2"}}
+,{"name": "Hashing UsageSet", "ph": "X", "dur": 2.70000000000437, "tid": 1, "ts": 1890990, "pid": 1, "args": {"0":"CAB-fcd86d6471d070555be81ab96d831fd2"}}
+,{"name": "Hashing ReferenceMap", "ph": "X", "dur": 4.50000000000728, "tid": 1, "ts": 1890993, "pid": 1, "args": {"0":"CAB-fcd86d6471d070555be81ab96d831fd2"}}
+,{"name": "Hashing Info", "ph": "X", "dur": 83.0000000000837, "tid": 1, "ts": 1890997, "pid": 1, "args": {"0":"CAB-fcd86d6471d070555be81ab96d831fd2"}}
+,{"name": "Hashing Objects", "ph": "X", "dur": 197.900000000118, "tid": 1, "ts": 1891081, "pid": 1, "args": {"0":"CAB-fcd86d6471d070555be81ab96d831fd2"}}
+,{"name": "GetCacheEntry", "ph": "X", "dur": 211.800000000039, "tid": 1, "ts": 1891344, "pid": 1, "args": {"0":"CAB-572638aaef54c276b03b1115a6ee6185"}}
+,{"name": "Gather Objects AssetBundleWriteOperation", "ph": "X", "dur": 39.8000000000138, "tid": 1, "ts": 1891364, "pid": 1, "args": {"0":"CAB-572638aaef54c276b03b1115a6ee6185"}}
+,{"name": "Hashing Command", "ph": "X", "dur": 19.7999999998046, "tid": 1, "ts": 1891405, "pid": 1, "args": {"0":"CAB-572638aaef54c276b03b1115a6ee6185"}}
+,{"name": "Hashing UsageSet", "ph": "X", "dur": 2.0999999999276, "tid": 1, "ts": 1891425, "pid": 1, "args": {"0":"CAB-572638aaef54c276b03b1115a6ee6185"}}
+,{"name": "Hashing ReferenceMap", "ph": "X", "dur": 3.49999999980355, "tid": 1, "ts": 1891427, "pid": 1, "args": {"0":"CAB-572638aaef54c276b03b1115a6ee6185"}}
+,{"name": "Hashing Info", "ph": "X", "dur": 21.8999999999596, "tid": 1, "ts": 1891431, "pid": 1, "args": {"0":"CAB-572638aaef54c276b03b1115a6ee6185"}}
+,{"name": "Hashing Objects", "ph": "X", "dur": 41.5000000000418, "tid": 1, "ts": 1891453, "pid": 1, "args": {"0":"CAB-572638aaef54c276b03b1115a6ee6185"}}
+,{"name": "GetCacheEntry", "ph": "X", "dur": 759.999999999991, "tid": 1, "ts": 1891558, "pid": 1, "args": {"0":"CAB-2b1b23efae5a7f676db065c6578d2652"}}
+,{"name": "Gather Objects AssetBundleWriteOperation", "ph": "X", "dur": 323.100000000068, "tid": 1, "ts": 1891577, "pid": 1, "args": {"0":"CAB-2b1b23efae5a7f676db065c6578d2652"}}
+,{"name": "Hashing Command", "ph": "X", "dur": 62.7999999999247, "tid": 1, "ts": 1891901, "pid": 1, "args": {"0":"CAB-2b1b23efae5a7f676db065c6578d2652"}}
+,{"name": "Hashing UsageSet", "ph": "X", "dur": 2.79999999997926, "tid": 1, "ts": 1891965, "pid": 1, "args": {"0":"CAB-2b1b23efae5a7f676db065c6578d2652"}}
+,{"name": "Hashing ReferenceMap", "ph": "X", "dur": 4.59999999998217, "tid": 1, "ts": 1891968, "pid": 1, "args": {"0":"CAB-2b1b23efae5a7f676db065c6578d2652"}}
+,{"name": "Hashing Info", "ph": "X", "dur": 82.8000000001339, "tid": 1, "ts": 1891972, "pid": 1, "args": {"0":"CAB-2b1b23efae5a7f676db065c6578d2652"}}
+,{"name": "Hashing Objects", "ph": "X", "dur": 199.400000000196, "tid": 1, "ts": 1892056, "pid": 1, "args": {"0":"CAB-2b1b23efae5a7f676db065c6578d2652"}}
+,{"name": "GetCacheEntry", "ph": "X", "dur": 247.700000000123, "tid": 1, "ts": 1892319, "pid": 1, "args": {"0":"CAB-a8cf7e9883d0b457b79109a80bf07546"}}
+,{"name": "Gather Objects AssetBundleWriteOperation", "ph": "X", "dur": 42.8999999999178, "tid": 1, "ts": 1892339, "pid": 1, "args": {"0":"CAB-a8cf7e9883d0b457b79109a80bf07546"}}
+,{"name": "Hashing Command", "ph": "X", "dur": 25.7000000001426, "tid": 1, "ts": 1892383, "pid": 1, "args": {"0":"CAB-a8cf7e9883d0b457b79109a80bf07546"}}
+,{"name": "Hashing UsageSet", "ph": "X", "dur": 2.20000000012988, "tid": 1, "ts": 1892409, "pid": 1, "args": {"0":"CAB-a8cf7e9883d0b457b79109a80bf07546"}}
+,{"name": "Hashing ReferenceMap", "ph": "X", "dur": 3.69999999998072, "tid": 1, "ts": 1892411, "pid": 1, "args": {"0":"CAB-a8cf7e9883d0b457b79109a80bf07546"}}
+,{"name": "Hashing Info", "ph": "X", "dur": 37.1999999999844, "tid": 1, "ts": 1892415, "pid": 1, "args": {"0":"CAB-a8cf7e9883d0b457b79109a80bf07546"}}
+,{"name": "Hashing Objects", "ph": "X", "dur": 51.5000000000327, "tid": 1, "ts": 1892453, "pid": 1, "args": {"0":"CAB-a8cf7e9883d0b457b79109a80bf07546"}}
+,{"name": "GetCacheEntry", "ph": "X", "dur": 813.000000000102, "tid": 1, "ts": 1892568, "pid": 1, "args": {"0":"CAB-13401fb7ccc3de037e0680172938a206"}}
+,{"name": "Gather Objects AssetBundleWriteOperation", "ph": "X", "dur": 333.300000000008, "tid": 1, "ts": 1892588, "pid": 1, "args": {"0":"CAB-13401fb7ccc3de037e0680172938a206"}}
+,{"name": "Hashing Command", "ph": "X", "dur": 70.5000000000382, "tid": 1, "ts": 1892922, "pid": 1, "args": {"0":"CAB-13401fb7ccc3de037e0680172938a206"}}
+,{"name": "Hashing UsageSet", "ph": "X", "dur": 2.70000000000437, "tid": 1, "ts": 1892993, "pid": 1, "args": {"0":"CAB-13401fb7ccc3de037e0680172938a206"}}
+,{"name": "Hashing ReferenceMap", "ph": "X", "dur": 4.99999999988177, "tid": 1, "ts": 1892996, "pid": 1, "args": {"0":"CAB-13401fb7ccc3de037e0680172938a206"}}
+,{"name": "Hashing Info", "ph": "X", "dur": 105.600000000095, "tid": 1, "ts": 1893001, "pid": 1, "args": {"0":"CAB-13401fb7ccc3de037e0680172938a206"}}
+,{"name": "Hashing Objects", "ph": "X", "dur": 210.400000000163, "tid": 1, "ts": 1893107, "pid": 1, "args": {"0":"CAB-13401fb7ccc3de037e0680172938a206"}}
+,{"name": "GetCacheEntry", "ph": "X", "dur": 248.099999999795, "tid": 1, "ts": 1893383, "pid": 1, "args": {"0":"CAB-96abe456d7cfeaba6149bd7d8a756659"}}
+,{"name": "Gather Objects AssetBundleWriteOperation", "ph": "X", "dur": 43.7999999999192, "tid": 1, "ts": 1893402, "pid": 1, "args": {"0":"CAB-96abe456d7cfeaba6149bd7d8a756659"}}
+,{"name": "Hashing Command", "ph": "X", "dur": 26.0000000000673, "tid": 1, "ts": 1893447, "pid": 1, "args": {"0":"CAB-96abe456d7cfeaba6149bd7d8a756659"}}
+,{"name": "Hashing UsageSet", "ph": "X", "dur": 2.70000000000437, "tid": 1, "ts": 1893473, "pid": 1, "args": {"0":"CAB-96abe456d7cfeaba6149bd7d8a756659"}}
+,{"name": "Hashing ReferenceMap", "ph": "X", "dur": 3.40000000005602, "tid": 1, "ts": 1893476, "pid": 1, "args": {"0":"CAB-96abe456d7cfeaba6149bd7d8a756659"}}
+,{"name": "Hashing Info", "ph": "X", "dur": 36.6999999998825, "tid": 1, "ts": 1893480, "pid": 1, "args": {"0":"CAB-96abe456d7cfeaba6149bd7d8a756659"}}
+,{"name": "Hashing Objects", "ph": "X", "dur": 51.2999999998556, "tid": 1, "ts": 1893517, "pid": 1, "args": {"0":"CAB-96abe456d7cfeaba6149bd7d8a756659"}}
+,{"name": "GetCacheEntry", "ph": "X", "dur": 1140.89999999987, "tid": 1, "ts": 1893633, "pid": 1, "args": {"0":"CAB-ebf12be1d9c7867d357f24c2a6088d39"}}
+,{"name": "Gather Objects AssetBundleWriteOperation", "ph": "X", "dur": 461.700000000064, "tid": 1, "ts": 1893652, "pid": 1, "args": {"0":"CAB-ebf12be1d9c7867d357f24c2a6088d39"}}
+,{"name": "Hashing Command", "ph": "X", "dur": 105.000000000018, "tid": 1, "ts": 1894115, "pid": 1, "args": {"0":"CAB-ebf12be1d9c7867d357f24c2a6088d39"}}
+,{"name": "Hashing UsageSet", "ph": "X", "dur": 2.89999999995416, "tid": 1, "ts": 1894220, "pid": 1, "args": {"0":"CAB-ebf12be1d9c7867d357f24c2a6088d39"}}
+,{"name": "Hashing ReferenceMap", "ph": "X", "dur": 5.09999999985666, "tid": 1, "ts": 1894224, "pid": 1, "args": {"0":"CAB-ebf12be1d9c7867d357f24c2a6088d39"}}
+,{"name": "Hashing Info", "ph": "X", "dur": 162.900000000036, "tid": 1, "ts": 1894230, "pid": 1, "args": {"0":"CAB-ebf12be1d9c7867d357f24c2a6088d39"}}
+,{"name": "Hashing Objects", "ph": "X", "dur": 316.199999999981, "tid": 1, "ts": 1894393, "pid": 1, "args": {"0":"CAB-ebf12be1d9c7867d357f24c2a6088d39"}}
+,{"name": "GetCacheEntry", "ph": "X", "dur": 924.70000000003, "tid": 1, "ts": 1894776, "pid": 1, "args": {"0":"CAB-e0e868e1a4508c641226989c4c20c91b"}}
+,{"name": "Gather Objects AssetBundleWriteOperation", "ph": "X", "dur": 392.299999999977, "tid": 1, "ts": 1894797, "pid": 1, "args": {"0":"CAB-e0e868e1a4508c641226989c4c20c91b"}}
+,{"name": "Hashing Command", "ph": "X", "dur": 134.299999999939, "tid": 1, "ts": 1895190, "pid": 1, "args": {"0":"CAB-e0e868e1a4508c641226989c4c20c91b"}}
+,{"name": "Hashing UsageSet", "ph": "X", "dur": 10.1999999999407, "tid": 1, "ts": 1895325, "pid": 1, "args": {"0":"CAB-e0e868e1a4508c641226989c4c20c91b"}}
+,{"name": "Hashing ReferenceMap", "ph": "X", "dur": 5.90000000011059, "tid": 1, "ts": 1895335, "pid": 1, "args": {"0":"CAB-e0e868e1a4508c641226989c4c20c91b"}}
+,{"name": "Hashing Info", "ph": "X", "dur": 73.2000000000426, "tid": 1, "ts": 1895342, "pid": 1, "args": {"0":"CAB-e0e868e1a4508c641226989c4c20c91b"}}
+,{"name": "Hashing Objects", "ph": "X", "dur": 222.000000000207, "tid": 1, "ts": 1895415, "pid": 1, "args": {"0":"CAB-e0e868e1a4508c641226989c4c20c91b"}}
+,{"name": "GetCacheEntry", "ph": "X", "dur": 3741.29999999991, "tid": 1, "ts": 1895702, "pid": 1, "args": {"0":"CAB-32a180e6d4ecb83acd16155e8623cce0.sharedAssets"}}
+,{"name": "Gather Objects", "ph": "X", "dur": 164.099999999962, "tid": 1, "ts": 1896955, "pid": 1, "args": {"0":"CAB-32a180e6d4ecb83acd16155e8623cce0.sharedAssets"}}
+,{"name": "Hashing Command", "ph": "X", "dur": 54.5999999999367, "tid": 1, "ts": 1897124, "pid": 1, "args": {"0":"CAB-32a180e6d4ecb83acd16155e8623cce0.sharedAssets"}}
+,{"name": "Hashing UsageSet", "ph": "X", "dur": 42.8000000001703, "tid": 1, "ts": 1897181, "pid": 1, "args": {"0":"CAB-32a180e6d4ecb83acd16155e8623cce0.sharedAssets"}}
+,{"name": "Hashing ReferenceMap", "ph": "X", "dur": 34.4000000000051, "tid": 1, "ts": 1897226, "pid": 1, "args": {"0":"CAB-32a180e6d4ecb83acd16155e8623cce0.sharedAssets"}}
+,{"name": "Hashing PreloadInfo", "ph": "X", "dur": 191.000000000031, "tid": 1, "ts": 1897263, "pid": 1, "args": {"0":"CAB-32a180e6d4ecb83acd16155e8623cce0.sharedAssets"}}
+,{"name": "Hashing Info", "ph": "X", "dur": 549.600000000055, "tid": 1, "ts": 1897457, "pid": 1, "args": {"0":"CAB-32a180e6d4ecb83acd16155e8623cce0.sharedAssets"}}
+,{"name": "Hashing Objects", "ph": "X", "dur": 105.199999999968, "tid": 1, "ts": 1898010, "pid": 1, "args": {"0":"CAB-32a180e6d4ecb83acd16155e8623cce0.sharedAssets"}}
+,{"name": "GetCacheEntry", "ph": "X", "dur": 590.800000000172, "tid": 1, "ts": 1899445, "pid": 1, "args": {"0":"CAB-e206c28696bdd20f26ce938127202e64.sharedAssets"}}
+,{"name": "Gather Objects", "ph": "X", "dur": 119.599999999991, "tid": 1, "ts": 1899502, "pid": 1, "args": {"0":"CAB-e206c28696bdd20f26ce938127202e64.sharedAssets"}}
+,{"name": "Hashing Command", "ph": "X", "dur": 58.1999999999425, "tid": 1, "ts": 1899622, "pid": 1, "args": {"0":"CAB-e206c28696bdd20f26ce938127202e64.sharedAssets"}}
+,{"name": "Hashing UsageSet", "ph": "X", "dur": 2.60000000002947, "tid": 1, "ts": 1899681, "pid": 1, "args": {"0":"CAB-e206c28696bdd20f26ce938127202e64.sharedAssets"}}
+,{"name": "Hashing ReferenceMap", "ph": "X", "dur": 5.59999999995853, "tid": 1, "ts": 1899684, "pid": 1, "args": {"0":"CAB-e206c28696bdd20f26ce938127202e64.sharedAssets"}}
+,{"name": "Hashing PreloadInfo", "ph": "X", "dur": 22.8000000001884, "tid": 1, "ts": 1899690, "pid": 1, "args": {"0":"CAB-e206c28696bdd20f26ce938127202e64.sharedAssets"}}
+,{"name": "Hashing Info", "ph": "X", "dur": 11.299999999892, "tid": 1, "ts": 1899713, "pid": 1, "args": {"0":"CAB-e206c28696bdd20f26ce938127202e64.sharedAssets"}}
+,{"name": "Hashing Objects", "ph": "X", "dur": 122.100000000046, "tid": 1, "ts": 1899725, "pid": 1, "args": {"0":"CAB-e206c28696bdd20f26ce938127202e64.sharedAssets"}}
+,{"name": "GetCacheEntry", "ph": "X", "dur": 419.799999999896, "tid": 1, "ts": 1900038, "pid": 1, "args": {"0":"CAB-349cce993f888dca0072c5ac185a555b"}}
+,{"name": "Gather Objects AssetBundleWriteOperation", "ph": "X", "dur": 139.999999999873, "tid": 1, "ts": 1900061, "pid": 1, "args": {"0":"CAB-349cce993f888dca0072c5ac185a555b"}}
+,{"name": "Hashing Command", "ph": "X", "dur": 39.3000000001393, "tid": 1, "ts": 1900202, "pid": 1, "args": {"0":"CAB-349cce993f888dca0072c5ac185a555b"}}
+,{"name": "Hashing UsageSet", "ph": "X", "dur": 2.40000000007967, "tid": 1, "ts": 1900241, "pid": 1, "args": {"0":"CAB-349cce993f888dca0072c5ac185a555b"}}
+,{"name": "Hashing ReferenceMap", "ph": "X", "dur": 4.80000000015934, "tid": 1, "ts": 1900244, "pid": 1, "args": {"0":"CAB-349cce993f888dca0072c5ac185a555b"}}
+,{"name": "Hashing Info", "ph": "X", "dur": 43.1999999998425, "tid": 1, "ts": 1900249, "pid": 1, "args": {"0":"CAB-349cce993f888dca0072c5ac185a555b"}}
+,{"name": "Hashing Objects", "ph": "X", "dur": 101.599999999962, "tid": 1, "ts": 1900293, "pid": 1, "args": {"0":"CAB-349cce993f888dca0072c5ac185a555b"}}
+,{"name": "GetCacheEntry", "ph": "X", "dur": 4739.59999999988, "tid": 1, "ts": 1900459, "pid": 1, "args": {"0":"CAB-ac61287229b2e8a8254986e96f6ac3de"}}
+,{"name": "Gather Objects AssetBundleWriteOperation", "ph": "X", "dur": 2994.09999999989, "tid": 1, "ts": 1900479, "pid": 1, "args": {"0":"CAB-ac61287229b2e8a8254986e96f6ac3de"}}
+,{"name": "Hashing Command", "ph": "X", "dur": 425.899999999956, "tid": 1, "ts": 1903475, "pid": 1, "args": {"0":"CAB-ac61287229b2e8a8254986e96f6ac3de"}}
+,{"name": "Hashing UsageSet", "ph": "X", "dur": 1.89999999997781, "tid": 1, "ts": 1903902, "pid": 1, "args": {"0":"CAB-ac61287229b2e8a8254986e96f6ac3de"}}
+,{"name": "Hashing ReferenceMap", "ph": "X", "dur": 10.8000000000175, "tid": 1, "ts": 1903904, "pid": 1, "args": {"0":"CAB-ac61287229b2e8a8254986e96f6ac3de"}}
+,{"name": "Hashing Info", "ph": "X", "dur": 211.000000000013, "tid": 1, "ts": 1903915, "pid": 1, "args": {"0":"CAB-ac61287229b2e8a8254986e96f6ac3de"}}
+,{"name": "Hashing Objects", "ph": "X", "dur": 1006.39999999999, "tid": 1, "ts": 1904126, "pid": 1, "args": {"0":"CAB-ac61287229b2e8a8254986e96f6ac3de"}}
+,{"name": "GetCacheEntry", "ph": "X", "dur": 5036.20000000001, "tid": 1, "ts": 1905200, "pid": 1, "args": {"0":"CAB-d86cd2c27a015f3da1e7ca1360d85d42"}}
+,{"name": "Gather Objects AssetBundleWriteOperation", "ph": "X", "dur": 3133.19999999999, "tid": 1, "ts": 1905222, "pid": 1, "args": {"0":"CAB-d86cd2c27a015f3da1e7ca1360d85d42"}}
+,{"name": "Hashing Command", "ph": "X", "dur": 460.399999999936, "tid": 1, "ts": 1908356, "pid": 1, "args": {"0":"CAB-d86cd2c27a015f3da1e7ca1360d85d42"}}
+,{"name": "Hashing UsageSet", "ph": "X", "dur": 2.50000000005457, "tid": 1, "ts": 1908817, "pid": 1, "args": {"0":"CAB-d86cd2c27a015f3da1e7ca1360d85d42"}}
+,{"name": "Hashing ReferenceMap", "ph": "X", "dur": 10.4000000001179, "tid": 1, "ts": 1908820, "pid": 1, "args": {"0":"CAB-d86cd2c27a015f3da1e7ca1360d85d42"}}
+,{"name": "Hashing Info", "ph": "X", "dur": 229.299999999967, "tid": 1, "ts": 1908831, "pid": 1, "args": {"0":"CAB-d86cd2c27a015f3da1e7ca1360d85d42"}}
+,{"name": "Hashing Objects", "ph": "X", "dur": 1101.89999999989, "tid": 1, "ts": 1909061, "pid": 1, "args": {"0":"CAB-d86cd2c27a015f3da1e7ca1360d85d42"}}
+,{"name": "GetCacheEntry", "ph": "X", "dur": 1719.29999999998, "tid": 1, "ts": 1910239, "pid": 1, "args": {"0":"CAB-3b82ebb820ac853763b28d69f9221966"}}
+,{"name": "Gather Objects AssetBundleWriteOperation", "ph": "X", "dur": 1062.40000000003, "tid": 1, "ts": 1910262, "pid": 1, "args": {"0":"CAB-3b82ebb820ac853763b28d69f9221966"}}
+,{"name": "Hashing Command", "ph": "X", "dur": 118.099999999913, "tid": 1, "ts": 1911325, "pid": 1, "args": {"0":"CAB-3b82ebb820ac853763b28d69f9221966"}}
+,{"name": "Hashing UsageSet", "ph": "X", "dur": 1.99999999995271, "tid": 1, "ts": 1911444, "pid": 1, "args": {"0":"CAB-3b82ebb820ac853763b28d69f9221966"}}
+,{"name": "Hashing ReferenceMap", "ph": "X", "dur": 5.40000000000873, "tid": 1, "ts": 1911446, "pid": 1, "args": {"0":"CAB-3b82ebb820ac853763b28d69f9221966"}}
+,{"name": "Hashing Info", "ph": "X", "dur": 70.2000000001135, "tid": 1, "ts": 1911452, "pid": 1, "args": {"0":"CAB-3b82ebb820ac853763b28d69f9221966"}}
+,{"name": "Hashing Objects", "ph": "X", "dur": 367.199999999912, "tid": 1, "ts": 1911524, "pid": 1, "args": {"0":"CAB-3b82ebb820ac853763b28d69f9221966"}}
+,{"name": "GetCacheEntry", "ph": "X", "dur": 804.200000000037, "tid": 1, "ts": 1911959, "pid": 1, "args": {"0":"CAB-60ab678962f383594ed75e820bdf50f7"}}
+,{"name": "Gather Objects AssetBundleWriteOperation", "ph": "X", "dur": 366.100000000188, "tid": 1, "ts": 1911981, "pid": 1, "args": {"0":"CAB-60ab678962f383594ed75e820bdf50f7"}}
+,{"name": "Hashing Command", "ph": "X", "dur": 68.4999999998581, "tid": 1, "ts": 1912348, "pid": 1, "args": {"0":"CAB-60ab678962f383594ed75e820bdf50f7"}}
+,{"name": "Hashing UsageSet", "ph": "X", "dur": 1.80000000000291, "tid": 1, "ts": 1912417, "pid": 1, "args": {"0":"CAB-60ab678962f383594ed75e820bdf50f7"}}
+,{"name": "Hashing ReferenceMap", "ph": "X", "dur": 3.50000000003092, "tid": 1, "ts": 1912419, "pid": 1, "args": {"0":"CAB-60ab678962f383594ed75e820bdf50f7"}}
+,{"name": "Hashing Info", "ph": "X", "dur": 94.0999999997985, "tid": 1, "ts": 1912423, "pid": 1, "args": {"0":"CAB-60ab678962f383594ed75e820bdf50f7"}}
+,{"name": "Hashing Objects", "ph": "X", "dur": 183.199999999943, "tid": 1, "ts": 1912517, "pid": 1, "args": {"0":"CAB-60ab678962f383594ed75e820bdf50f7"}}
+,{"name": "GetCacheEntry", "ph": "X", "dur": 376.099999999951, "tid": 1, "ts": 1912765, "pid": 1, "args": {"0":"CAB-15d7bffe8b4700a11ed78add064f01e7"}}
+,{"name": "Gather Objects AssetBundleWriteOperation", "ph": "X", "dur": 104.000000000042, "tid": 1, "ts": 1912785, "pid": 1, "args": {"0":"CAB-15d7bffe8b4700a11ed78add064f01e7"}}
+,{"name": "Hashing Command", "ph": "X", "dur": 31.6000000000258, "tid": 1, "ts": 1912891, "pid": 1, "args": {"0":"CAB-15d7bffe8b4700a11ed78add064f01e7"}}
+,{"name": "Hashing UsageSet", "ph": "X", "dur": 2.0999999999276, "tid": 1, "ts": 1912923, "pid": 1, "args": {"0":"CAB-15d7bffe8b4700a11ed78add064f01e7"}}
+,{"name": "Hashing ReferenceMap", "ph": "X", "dur": 3.29999999985375, "tid": 1, "ts": 1912926, "pid": 1, "args": {"0":"CAB-15d7bffe8b4700a11ed78add064f01e7"}}
+,{"name": "Hashing Info", "ph": "X", "dur": 55.5999999999131, "tid": 1, "ts": 1912929, "pid": 1, "args": {"0":"CAB-15d7bffe8b4700a11ed78add064f01e7"}}
+,{"name": "Hashing Objects", "ph": "X", "dur": 91.1999999998443, "tid": 1, "ts": 1912985, "pid": 1, "args": {"0":"CAB-15d7bffe8b4700a11ed78add064f01e7"}}
+,{"name": "GetCacheEntry", "ph": "X", "dur": 300.299999999879, "tid": 1, "ts": 1913143, "pid": 1, "args": {"0":"CAB-c5d6b50add977a4468b5edd35101e553"}}
+,{"name": "Gather Objects AssetBundleWriteOperation", "ph": "X", "dur": 88.5999999998148, "tid": 1, "ts": 1913164, "pid": 1, "args": {"0":"CAB-c5d6b50add977a4468b5edd35101e553"}}
+,{"name": "Hashing Command", "ph": "X", "dur": 25.3000000000156, "tid": 1, "ts": 1913253, "pid": 1, "args": {"0":"CAB-c5d6b50add977a4468b5edd35101e553"}}
+,{"name": "Hashing UsageSet", "ph": "X", "dur": 1.89999999997781, "tid": 1, "ts": 1913279, "pid": 1, "args": {"0":"CAB-c5d6b50add977a4468b5edd35101e553"}}
+,{"name": "Hashing ReferenceMap", "ph": "X", "dur": 3.19999999987886, "tid": 1, "ts": 1913281, "pid": 1, "args": {"0":"CAB-c5d6b50add977a4468b5edd35101e553"}}
+,{"name": "Hashing Info", "ph": "X", "dur": 28.1000000002223, "tid": 1, "ts": 1913285, "pid": 1, "args": {"0":"CAB-c5d6b50add977a4468b5edd35101e553"}}
+,{"name": "Hashing Objects", "ph": "X", "dur": 66.8000000000575, "tid": 1, "ts": 1913313, "pid": 1, "args": {"0":"CAB-c5d6b50add977a4468b5edd35101e553"}}
+,{"name": "GetCacheEntry", "ph": "X", "dur": 453.599999999824, "tid": 1, "ts": 1913445, "pid": 1, "args": {"0":"CAB-a0ce2c9a530b99c3e1a92c56a6d45ad7"}}
+,{"name": "Gather Objects AssetBundleWriteOperation", "ph": "X", "dur": 138.799999999947, "tid": 1, "ts": 1913464, "pid": 1, "args": {"0":"CAB-a0ce2c9a530b99c3e1a92c56a6d45ad7"}}
+,{"name": "Hashing Command", "ph": "X", "dur": 49.900000000207, "tid": 1, "ts": 1913604, "pid": 1, "args": {"0":"CAB-a0ce2c9a530b99c3e1a92c56a6d45ad7"}}
+,{"name": "Hashing UsageSet", "ph": "X", "dur": 1.80000000000291, "tid": 1, "ts": 1913654, "pid": 1, "args": {"0":"CAB-a0ce2c9a530b99c3e1a92c56a6d45ad7"}}
+,{"name": "Hashing ReferenceMap", "ph": "X", "dur": 2.90000000018154, "tid": 1, "ts": 1913656, "pid": 1, "args": {"0":"CAB-a0ce2c9a530b99c3e1a92c56a6d45ad7"}}
+,{"name": "Hashing Info", "ph": "X", "dur": 66.7000000000826, "tid": 1, "ts": 1913659, "pid": 1, "args": {"0":"CAB-a0ce2c9a530b99c3e1a92c56a6d45ad7"}}
+,{"name": "Hashing Objects", "ph": "X", "dur": 107.500000000073, "tid": 1, "ts": 1913727, "pid": 1, "args": {"0":"CAB-a0ce2c9a530b99c3e1a92c56a6d45ad7"}}
+,{"name": "GetCacheEntry", "ph": "X", "dur": 214.999999999918, "tid": 1, "ts": 1913900, "pid": 1, "args": {"0":"CAB-54e9e9d35611899b813c42f2bce6c2d6"}}
+,{"name": "Gather Objects AssetBundleWriteOperation", "ph": "X", "dur": 40.4000000000906, "tid": 1, "ts": 1913920, "pid": 1, "args": {"0":"CAB-54e9e9d35611899b813c42f2bce6c2d6"}}
+,{"name": "Hashing Command", "ph": "X", "dur": 20.6000000000586, "tid": 1, "ts": 1913961, "pid": 1, "args": {"0":"CAB-54e9e9d35611899b813c42f2bce6c2d6"}}
+,{"name": "Hashing UsageSet", "ph": "X", "dur": 1.60000000005311, "tid": 1, "ts": 1913982, "pid": 1, "args": {"0":"CAB-54e9e9d35611899b813c42f2bce6c2d6"}}
+,{"name": "Hashing ReferenceMap", "ph": "X", "dur": 3.40000000005602, "tid": 1, "ts": 1913984, "pid": 1, "args": {"0":"CAB-54e9e9d35611899b813c42f2bce6c2d6"}}
+,{"name": "Hashing Info", "ph": "X", "dur": 21.1000000001604, "tid": 1, "ts": 1913988, "pid": 1, "args": {"0":"CAB-54e9e9d35611899b813c42f2bce6c2d6"}}
+,{"name": "Hashing Objects", "ph": "X", "dur": 42.5000000000182, "tid": 1, "ts": 1914009, "pid": 1, "args": {"0":"CAB-54e9e9d35611899b813c42f2bce6c2d6"}}
+,{"name": "GetCacheEntry", "ph": "X", "dur": 223.899999999958, "tid": 1, "ts": 1914116, "pid": 1, "args": {"0":"CAB-182d17f015e9b8f78d88cd6d9a59e175"}}
+,{"name": "Gather Objects AssetBundleWriteOperation", "ph": "X", "dur": 41.9000000001688, "tid": 1, "ts": 1914135, "pid": 1, "args": {"0":"CAB-182d17f015e9b8f78d88cd6d9a59e175"}}
+,{"name": "Hashing Command", "ph": "X", "dur": 18.7999999998283, "tid": 1, "ts": 1914178, "pid": 1, "args": {"0":"CAB-182d17f015e9b8f78d88cd6d9a59e175"}}
+,{"name": "Hashing UsageSet", "ph": "X", "dur": 1.60000000005311, "tid": 1, "ts": 1914198, "pid": 1, "args": {"0":"CAB-182d17f015e9b8f78d88cd6d9a59e175"}}
+,{"name": "Hashing ReferenceMap", "ph": "X", "dur": 3.60000000000582, "tid": 1, "ts": 1914199, "pid": 1, "args": {"0":"CAB-182d17f015e9b8f78d88cd6d9a59e175"}}
+,{"name": "Hashing Info", "ph": "X", "dur": 31.6000000000258, "tid": 1, "ts": 1914203, "pid": 1, "args": {"0":"CAB-182d17f015e9b8f78d88cd6d9a59e175"}}
+,{"name": "Hashing Objects", "ph": "X", "dur": 41.0999999999149, "tid": 1, "ts": 1914235, "pid": 1, "args": {"0":"CAB-182d17f015e9b8f78d88cd6d9a59e175"}}
+,{"name": "GetCacheEntry", "ph": "X", "dur": 236.400000000003, "tid": 1, "ts": 1914342, "pid": 1, "args": {"0":"CAB-3e51fd75ba442dd3466920934513abf3"}}
+,{"name": "Gather Objects AssetBundleWriteOperation", "ph": "X", "dur": 44.1000000000713, "tid": 1, "ts": 1914361, "pid": 1, "args": {"0":"CAB-3e51fd75ba442dd3466920934513abf3"}}
+,{"name": "Hashing Command", "ph": "X", "dur": 25.9000000000924, "tid": 1, "ts": 1914406, "pid": 1, "args": {"0":"CAB-3e51fd75ba442dd3466920934513abf3"}}
+,{"name": "Hashing UsageSet", "ph": "X", "dur": 2.10000000015498, "tid": 1, "ts": 1914433, "pid": 1, "args": {"0":"CAB-3e51fd75ba442dd3466920934513abf3"}}
+,{"name": "Hashing ReferenceMap", "ph": "X", "dur": 2.99999999992906, "tid": 1, "ts": 1914435, "pid": 1, "args": {"0":"CAB-3e51fd75ba442dd3466920934513abf3"}}
+,{"name": "Hashing Info", "ph": "X", "dur": 23.1999999998607, "tid": 1, "ts": 1914438, "pid": 1, "args": {"0":"CAB-3e51fd75ba442dd3466920934513abf3"}}
+,{"name": "Hashing Objects", "ph": "X", "dur": 52.3000000000593, "tid": 1, "ts": 1914462, "pid": 1, "args": {"0":"CAB-3e51fd75ba442dd3466920934513abf3"}}
+,{"name": "Load Cached Data", "ph": "X", "dur": 19839.0999999999, "tid": 1, "ts": 1915662, "pid": 1, "args": {"0":"Local Cache hit count: 41, Cache Server hit count: 0"}}
+,{"name": "LoadCachedData", "ph": "X", "dur": 19807.2, "tid": 1, "ts": 1915664, "pid": 1, "args": {"0":"43 items", "1":"Time spent deserializing: 19ms", "2":"Local Cache hit count: 41"}}
+,{"name": "Read and deserialize cache info", "ph": "X", "dur": 19788.2, "tid": 1, "ts": 1915672, "pid": 1}
+,{"name": "Check for changed dependencies", "ph": "X", "dur": 20.6999999998061, "tid": 1, "ts": 1935473, "pid": 1, "args": {"0":"Unchanged dependencies count: 41"}}
+,{"name": "Process Entries", "ph": "X", "dur": 67260.9, "tid": 1, "ts": 1935796, "pid": 1}
+,{"name": "Writing AssetBundleWriteOperation", "ph": "X", "dur": 15034.2000000001, "tid": 1, "ts": 1936816, "pid": 1, "args": {"0":"CAB-d86cd2c27a015f3da1e7ca1360d85d42"}}
+,{"name": "Writing AssetBundleWriteOperation", "ph": "X", "dur": 10534.3, "tid": 1, "ts": 1959488, "pid": 1, "args": {"0":"CAB-60ab678962f383594ed75e820bdf50f7"}}
+,{"name": "Process Cached Entries", "ph": "X", "dur": 235.300000000052, "tid": 1, "ts": 2003060, "pid": 1}
+,{"name": "Saving to Cache", "ph": "X", "dur": 7895.89999999998, "tid": 1, "ts": 2004605, "pid": 1}
+,{"name": "Creating Cached Infos", "ph": "X", "dur": 371.600000000171, "tid": 1, "ts": 2004608, "pid": 1}
+,{"name": "SaveCachedData", "ph": "X", "dur": 7516.3, "tid": 1, "ts": 2004982, "pid": 1, "args": {"0":"Saving 2 infos"}}
+,{"name": "SerializingCacheInfos[2]", "ph": "X", "dur": 6574.59999999992, "tid": 1, "ts": 2005921, "pid": 1}
+,{"name": "ArchiveAndCompressBundles", "ph": "X", "dur": 1165629.6, "tid": 1, "ts": 2012735, "pid": 1}
+,{"name": "CreateWorkItems", "ph": "X", "dur": 3290.50000000007, "tid": 1, "ts": 2014956, "pid": 1}
+,{"name": "Creating Cache Entries", "ph": "X", "dur": 3767.00000000005, "tid": 1, "ts": 2018253, "pid": 1}
+,{"name": "Load Cached Data", "ph": "X", "dur": 11784.2000000001, "tid": 1, "ts": 2022021, "pid": 1, "args": {"0":"Local Cache hit count: 41, Cache Server hit count: 0"}}
+,{"name": "LoadCachedData", "ph": "X", "dur": 11754.2000000001, "tid": 1, "ts": 2022023, "pid": 1, "args": {"0":"43 items", "1":"Time spent deserializing: 11ms", "2":"Local Cache hit count: 41"}}
+,{"name": "Read and deserialize cache info", "ph": "X", "dur": 11737.5, "tid": 1, "ts": 2022030, "pid": 1}
+,{"name": "Check for changed dependencies", "ph": "X", "dur": 19.9999999999818, "tid": 1, "ts": 2033778, "pid": 1, "args": {"0":"Unchanged dependencies count: 41"}}
+,{"name": "CopyingCachedFiles", "ph": "X", "dur": 15321.3999999998, "tid": 1, "ts": 2035285, "pid": 1}
+,{"name": "ArchiveItems", "ph": "X", "dur": 1116044.7, "tid": 1, "ts": 2050855, "pid": 1, "args": {"0":"Archiving 2 Bundles"}}
+,{"name": "ArchiveSingleItem", "ph": "X", "dur": 1113635.3, "tid": 192, "ts": 2050871, "pid": 1, "args": {"0":"assets_yooasset_samples_space_shooter_gameres_uipanelart.bundle"}}
+,{"name": "Copying From Cache", "ph": "X", "dur": 1124.69999999985, "tid": 192, "ts": 3163380, "pid": 1, "args": {"0":"C:\\unityproject\\2026.08.11YooAsset\\Library\\BuildCache\\b5\\b513adb8872dba60d9c123c84d4fb22d\\e62a53bdc4c0dad5a5d44bfc2526430c\\60ab678962f383594ed75e820bdf50f7 -> C:\\unityproject\\2026.08.11YooAsset\\Bundles\\StandaloneWindows64\\DefaultPackage\\OutputCache\\assets_yooasset_samples_space_shooter_gameres_uipanelart.bundle"}}
+,{"name": "ArchiveSingleItem", "ph": "X", "dur": 10142.6, "tid": 193, "ts": 2050878, "pid": 1, "args": {"0":"assets_yooasset_samples_space_shooter_gameres_uipanel_uihome.bundle"}}
+,{"name": "Copying From Cache", "ph": "X", "dur": 576.500000000001, "tid": 193, "ts": 2060442, "pid": 1, "args": {"0":"C:\\unityproject\\2026.08.11YooAsset\\Library\\BuildCache\\01\\01995c5fb7eca5d3244dda4c1642c641\\1ec53f3679d26b9dab05c9c3754fb19a\\d86cd2c27a015f3da1e7ca1360d85d42 -> C:\\unityproject\\2026.08.11YooAsset\\Bundles\\StandaloneWindows64\\DefaultPackage\\OutputCache\\assets_yooasset_samples_space_shooter_gameres_uipanel_uihome.bundle"}}
+,{"name": "PostArchiveProcessing", "ph": "X", "dur": 4144.80000000003, "tid": 1, "ts": 3167601, "pid": 1}
+,{"name": "Copying To Cache", "ph": "X", "dur": 4447.09999999986, "tid": 1, "ts": 3171747, "pid": 1}
+,{"name": "SaveCachedData", "ph": "X", "dur": 4137.40000000007, "tid": 1, "ts": 3172055, "pid": 1, "args": {"0":"Saving 2 infos"}}
+,{"name": "SerializingCacheInfos[2]", "ph": "X", "dur": 4031.1999999999, "tid": 1, "ts": 3172159, "pid": 1}
+,{"name": "AppendBundleHash", "ph": "X", "dur": 240.599999999631, "tid": 1, "ts": 3178478, "pid": 1}
+,{"name": "GenerateLinkXml", "ph": "X", "dur": 15447.2000000001, "tid": 1, "ts": 3178825, "pid": 1}
+,{"name": "PostWritingCallback", "ph": "X", "dur": 178.499999999985, "tid": 1, "ts": 3194391, "pid": 1}
+]
+}

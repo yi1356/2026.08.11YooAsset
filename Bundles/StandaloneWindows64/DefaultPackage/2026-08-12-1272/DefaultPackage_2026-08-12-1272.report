@@ -1,0 +1,1935 @@
+{
+    "Summary": {
+        "YooVersion": "",
+        "UnityVersion": "2021.3.30f1c1",
+        "BuildDate": "2026/8/12 21:12:25",
+        "BuildSeconds": 2,
+        "BuildTarget": 19,
+        "BuildPipeline": "ScriptableBuildPipeline",
+        "BuildBundleType": 2,
+        "BuildPackageName": "DefaultPackage",
+        "BuildPackageVersion": "2026-08-12-1272",
+        "BuildPackageNote": "2026/8/12 21:12:21",
+        "UniqueBundleName": false,
+        "EnableAddressable": true,
+        "SupportExtensionless": true,
+        "LocationToLower": false,
+        "IncludeAssetGuid": false,
+        "AutoCollectShaders": true,
+        "IgnoreRuleName": "YooAsset.Editor.NormalIgnoreRule",
+        "ClearBuildCacheFiles": false,
+        "UseAssetDependencyDB": false,
+        "EnableSharePackRule": true,
+        "SingleReferencedPackAlone": true,
+        "EncryptionServicesClassName": "YooAsset.Editor.EncryptionNone",
+        "ManifestProcessServicesClassName": "YooAsset.Editor.ManifestEncryptorNone",
+        "ManifestRestoreServicesClassName": "YooAsset.Editor.ManifestDecryptorNone",
+        "FileNameStyle": 0,
+        "CompressOption": 2,
+        "DisableWriteTypeTree": false,
+        "IgnoreTypeTreeChanges": false,
+        "ReplaceAssetPathWithAddress": false,
+        "WriteLinkXML": true,
+        "CacheServerHost": "",
+        "CacheServerPort": 0,
+        "BuiltinShadersBundleName": "unityshaders.bundle",
+        "MonoScriptsBundleName": "",
+        "AssetFileTotalCount": 95,
+        "MainAssetTotalCount": 25,
+        "AllBundleTotalCount": 43,
+        "AllBundleTotalSize": 7527670,
+        "EncryptedBundleTotalCount": 0,
+        "EncryptedBundleTotalSize": 0
+    },
+    "AssetInfos": [
+        {
+            "Address": "music_background",
+            "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/Audio/music_background.wav",
+            "AssetGuid": "7b04c59dd84f14039b601e1abbe7b884",
+            "AssetTags": [],
+            "MainBundleName": "assets_yooasset_samples_space_shooter_gameres_audio_music_background.bundle",
+            "MainBundleSize": 279568,
+            "DependAssets": [],
+            "DependBundles": []
+        },
+        {
+            "Address": "sound_explosion_asteroid",
+            "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/Audio/sound_explosion_asteroid.wav",
+            "AssetGuid": "3dc7455402dfa462b89a4bbd513955e9",
+            "AssetTags": [],
+            "MainBundleName": "assets_yooasset_samples_space_shooter_gameres_audio_sound_explosion_asteroid.bundle",
+            "MainBundleSize": 150773,
+            "DependAssets": [],
+            "DependBundles": []
+        },
+        {
+            "Address": "sound_explosion_enemy",
+            "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/Audio/sound_explosion_enemy.wav",
+            "AssetGuid": "72e76810224064300b7d32e8322a5d12",
+            "AssetTags": [],
+            "MainBundleName": "assets_yooasset_samples_space_shooter_gameres_audio_sound_explosion_enemy.bundle",
+            "MainBundleSize": 175667,
+            "DependAssets": [],
+            "DependBundles": []
+        },
+        {
+            "Address": "sound_explosion_player",
+            "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/Audio/sound_explosion_player.wav",
+            "AssetGuid": "a019ae3af8e864616b85773c509f5285",
+            "AssetTags": [],
+            "MainBundleName": "assets_yooasset_samples_space_shooter_gameres_audio_sound_explosion_player.bundle",
+            "MainBundleSize": 320654,
+            "DependAssets": [],
+            "DependBundles": []
+        },
+        {
+            "Address": "sound_weapon_enemy",
+            "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/Audio/sound_weapon_enemy.wav",
+            "AssetGuid": "1be4472894949437694aead55c6da60f",
+            "AssetTags": [],
+            "MainBundleName": "assets_yooasset_samples_space_shooter_gameres_audio_sound_weapon_enemy.bundle",
+            "MainBundleSize": 52244,
+            "DependAssets": [],
+            "DependBundles": []
+        },
+        {
+            "Address": "sound_weapon_player",
+            "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/Audio/sound_weapon_player.wav",
+            "AssetGuid": "bf75b984df8a84987bcf3a8bf6e2862d",
+            "AssetTags": [],
+            "MainBundleName": "assets_yooasset_samples_space_shooter_gameres_audio_sound_weapon_player.bundle",
+            "MainBundleSize": 64964,
+            "DependAssets": [],
+            "DependBundles": []
+        },
+        {
+            "Address": "engines_enemy",
+            "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/Effect/engines_enemy.prefab",
+            "AssetGuid": "93bdcaae53f95461785a8eeb8c01bc61",
+            "AssetTags": [],
+            "MainBundleName": "assets_yooasset_samples_space_shooter_gameres_effect_engines_enemy.bundle",
+            "MainBundleSize": 27835,
+            "DependAssets": [
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EffectArt/fx_enemyShip_engines_mat.mat",
+                    "AssetGUID": "1b4bad6cea5a94611b21f9757fe41444"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EffectArt/part_enginePulse_dff.tif",
+                    "AssetGUID": "eabb37cb6d738b443b398b701a64cd88"
+                }
+            ],
+            "DependBundles": [
+                "assets_yooasset_samples_space_shooter_gameres_effectart.bundle",
+                "unityshaders.bundle"
+            ]
+        },
+        {
+            "Address": "engines_player",
+            "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/Effect/engines_player.prefab",
+            "AssetGuid": "62ea8a5ca94c546f29ba6dea8f379a7b",
+            "AssetTags": [],
+            "MainBundleName": "assets_yooasset_samples_space_shooter_gameres_effect_engines_player.bundle",
+            "MainBundleSize": 28252,
+            "DependAssets": [
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EffectArt/part_jet_core_dff.tif",
+                    "AssetGUID": "0963e6c65b2b1f74d9f455e21901e2dc"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EffectArt/part_jet_core_mat.mat",
+                    "AssetGUID": "c58c9afddbd36d14d837fa218d772996"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EffectArt/part_jet_flare_dff.tif",
+                    "AssetGUID": "2cb5eef4d7d7bf6459dd13a3f8d90246"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EffectArt/part_jet_flare_mat.mat",
+                    "AssetGUID": "a7b030cffa2dc44478c14e49a22771c2"
+                }
+            ],
+            "DependBundles": [
+                "assets_yooasset_samples_space_shooter_gameres_effectart.bundle",
+                "unityshaders.bundle"
+            ]
+        },
+        {
+            "Address": "explosion_asteroid",
+            "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/Effect/explosion_asteroid.prefab",
+            "AssetGuid": "a6d58f54ce5934781962a4f887e834f3",
+            "AssetTags": [],
+            "MainBundleName": "assets_yooasset_samples_space_shooter_gameres_effect_explosion_asteroid.bundle",
+            "MainBundleSize": 31149,
+            "DependAssets": [
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/Audio/sound_explosion_asteroid.wav",
+                    "AssetGUID": "3dc7455402dfa462b89a4bbd513955e9"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EffectArt/part_glow_mat.mat",
+                    "AssetGUID": "0ed73dc47f4cb38489020d05e9f02c99"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EffectArt/part_shockwave_dff.tif",
+                    "AssetGUID": "04dbc0581071c254ea6564b2ff06ff9b"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EffectArt/part_shockwave_mat.mat",
+                    "AssetGUID": "1d46a17a95a444c08830612bc1146d1d"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EffectArt/part_spark_large_dff.tif",
+                    "AssetGUID": "7e91cd9bad7babf4b975882a4b7453cb"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EffectArt/part_spark_large_mat.mat",
+                    "AssetGUID": "97b1f8b25cca2bc458cb9d6127c8d186"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EffectArt/part_spark_small_dff.tif",
+                    "AssetGUID": "1478894bc9a1ed241b05b0862a7b8bce"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EffectArt/part_spark_white_mat.mat",
+                    "AssetGUID": "0f995b3145e0e7247a42da6cef1dbf23"
+                }
+            ],
+            "DependBundles": [
+                "assets_yooasset_samples_space_shooter_gameres_audio_sound_explosion_asteroid.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_effectart.bundle",
+                "unityshaders.bundle"
+            ]
+        },
+        {
+            "Address": "explosion_enemy",
+            "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/Effect/explosion_enemy.prefab",
+            "AssetGuid": "160925a6fe2664f2a978566b819f0af0",
+            "AssetTags": [],
+            "MainBundleName": "assets_yooasset_samples_space_shooter_gameres_effect_explosion_enemy.bundle",
+            "MainBundleSize": 31410,
+            "DependAssets": [
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/Audio/sound_explosion_enemy.wav",
+                    "AssetGUID": "72e76810224064300b7d32e8322a5d12"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EffectArt/part_blast_mat.mat",
+                    "AssetGUID": "1cfe02ffd0b74854ea5bcd1a3c63ac3c"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EffectArt/part_flash_dff.tif",
+                    "AssetGUID": "3e504a46a8fcec34db3c4776530c6eb2"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EffectArt/part_shockwave_dff.tif",
+                    "AssetGUID": "04dbc0581071c254ea6564b2ff06ff9b"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EffectArt/part_shockwave_mat.mat",
+                    "AssetGUID": "1d46a17a95a444c08830612bc1146d1d"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EffectArt/part_spark_blue_mat.mat",
+                    "AssetGUID": "b0c7cf51d3fecb446ab93bf854419715"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EffectArt/part_spark_large_dff.tif",
+                    "AssetGUID": "7e91cd9bad7babf4b975882a4b7453cb"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EffectArt/part_spark_large_mat.mat",
+                    "AssetGUID": "97b1f8b25cca2bc458cb9d6127c8d186"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EffectArt/part_spark_small_dff.tif",
+                    "AssetGUID": "1478894bc9a1ed241b05b0862a7b8bce"
+                }
+            ],
+            "DependBundles": [
+                "assets_yooasset_samples_space_shooter_gameres_audio_sound_explosion_enemy.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_effectart.bundle",
+                "unityshaders.bundle"
+            ]
+        },
+        {
+            "Address": "explosion_player",
+            "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/Effect/explosion_player.prefab",
+            "AssetGuid": "3455fe69f7ddc4604b95bf9b0a1e88d7",
+            "AssetTags": [],
+            "MainBundleName": "assets_yooasset_samples_space_shooter_gameres_effect_explosion_player.bundle",
+            "MainBundleSize": 32044,
+            "DependAssets": [
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/Audio/sound_explosion_player.wav",
+                    "AssetGUID": "a019ae3af8e864616b85773c509f5285"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EffectArt/part_blast_mat.mat",
+                    "AssetGUID": "1cfe02ffd0b74854ea5bcd1a3c63ac3c"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EffectArt/part_flash_dff.tif",
+                    "AssetGUID": "3e504a46a8fcec34db3c4776530c6eb2"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EffectArt/part_shockwave_dff.tif",
+                    "AssetGUID": "04dbc0581071c254ea6564b2ff06ff9b"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EffectArt/part_shockwave_mat.mat",
+                    "AssetGUID": "1d46a17a95a444c08830612bc1146d1d"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EffectArt/part_spark_large_dff.tif",
+                    "AssetGUID": "7e91cd9bad7babf4b975882a4b7453cb"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EffectArt/part_spark_large_mat.mat",
+                    "AssetGUID": "97b1f8b25cca2bc458cb9d6127c8d186"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EffectArt/part_spark_small_dff.tif",
+                    "AssetGUID": "1478894bc9a1ed241b05b0862a7b8bce"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EffectArt/part_spark_white_mat.mat",
+                    "AssetGUID": "0f995b3145e0e7247a42da6cef1dbf23"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EffectArt/part_spark_yellow_mat.mat",
+                    "AssetGUID": "a23eef5e20ff8cb46adf33491fc443fb"
+                }
+            ],
+            "DependBundles": [
+                "assets_yooasset_samples_space_shooter_gameres_audio_sound_explosion_player.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_effectart.bundle",
+                "unityshaders.bundle"
+            ]
+        },
+        {
+            "Address": "asteroid01",
+            "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/Entity/asteroid01.prefab",
+            "AssetGuid": "7d5f7699d6d1d48e485ac71126e12061",
+            "AssetTags": [],
+            "MainBundleName": "assets_yooasset_samples_space_shooter_gameres_entity_asteroid01.bundle",
+            "MainBundleSize": 4063,
+            "DependAssets": [
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EntityArt/prop_asteroid_01/Materials/prop_asteroid_01_mat.mat",
+                    "AssetGUID": "7b85eb4e396d005439827d83d02f2b58"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EntityArt/prop_asteroid_01/prop_asteroid_01.FBX",
+                    "AssetGUID": "baedbbad82997f445a8cb4da210404e0"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EntityArt/prop_asteroid_01/prop_asteroid_01_dff.tif",
+                    "AssetGUID": "ae6a7f967521769458b0913fa39caaf4"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EntityArt/prop_asteroid_01/prop_asteroid_01_mat.mat",
+                    "AssetGUID": "583ff7026dac91849b7c7b2468ba456b"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EntityArt/prop_asteroid_01/prop_asteroid_01_nrm.tif",
+                    "AssetGUID": "f6db5bbdfe0e9894798706814cd6b336"
+                }
+            ],
+            "DependBundles": [
+                "assets_yooasset_samples_space_shooter_gameres_entityart_prop_asteroid_01.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_entityart_prop_asteroid_01_materials.bundle",
+                "unityshaders.bundle"
+            ]
+        },
+        {
+            "Address": "asteroid02",
+            "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/Entity/asteroid02.prefab",
+            "AssetGuid": "9143e2b62ad50488482f9b73672fc331",
+            "AssetTags": [],
+            "MainBundleName": "assets_yooasset_samples_space_shooter_gameres_entity_asteroid02.bundle",
+            "MainBundleSize": 4122,
+            "DependAssets": [
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EntityArt/prop_asteroid_02/Materials/prop_asteroid_02_mat.mat",
+                    "AssetGUID": "e9dd46d4f887edc45973651b8b4eb652"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EntityArt/prop_asteroid_02/prop_asteroid_02.FBX",
+                    "AssetGUID": "9afa958d6d8235941b9badb42aae4370"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EntityArt/prop_asteroid_02/prop_asteroid_02_dff.tif",
+                    "AssetGUID": "ba157ba55f72c424a9e88f3c029997c4"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EntityArt/prop_asteroid_02/prop_asteroid_02_mat.mat",
+                    "AssetGUID": "578af1667322bab45b652b79a40bb4fb"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EntityArt/prop_asteroid_02/prop_asteroid_02_nrm.tif",
+                    "AssetGUID": "6d9b42ac01f24bf4d98923573f103575"
+                }
+            ],
+            "DependBundles": [
+                "assets_yooasset_samples_space_shooter_gameres_entityart_prop_asteroid_02.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_entityart_prop_asteroid_02_materials.bundle",
+                "unityshaders.bundle"
+            ]
+        },
+        {
+            "Address": "asteroid03",
+            "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/Entity/asteroid03.prefab",
+            "AssetGuid": "834bfaee90a9d4e04b1e8c1ca22cc88e",
+            "AssetTags": [],
+            "MainBundleName": "assets_yooasset_samples_space_shooter_gameres_entity_asteroid03.bundle",
+            "MainBundleSize": 4095,
+            "DependAssets": [
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EntityArt/prop_asteroid_03/Materials/prop_asteroid_03_mat.mat",
+                    "AssetGUID": "ecb55b3c70ac62c4594bcaa8b6f2b836"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EntityArt/prop_asteroid_03/prop_asteroid_03.FBX",
+                    "AssetGUID": "2768a9a4c8d289840918dcb879705893"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EntityArt/prop_asteroid_03/prop_asteroid_03_dff.tif",
+                    "AssetGUID": "836be25be3e1e8c41ae5545bc8a9a4d7"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EntityArt/prop_asteroid_03/prop_asteroid_03_mat.mat",
+                    "AssetGUID": "4c3865b2ac420cd46a9cde6ab468d016"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EntityArt/prop_asteroid_03/prop_asteroid_03_nrm.tif",
+                    "AssetGUID": "7eae0d2701845a54aa570b07c55dab44"
+                }
+            ],
+            "DependBundles": [
+                "assets_yooasset_samples_space_shooter_gameres_entityart_prop_asteroid_03.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_entityart_prop_asteroid_03_materials.bundle",
+                "unityshaders.bundle"
+            ]
+        },
+        {
+            "Address": "enemy_bullet",
+            "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/Entity/enemy_bullet.prefab",
+            "AssetGuid": "11e27c26ac87b40f0a62ec40d7261989",
+            "AssetTags": [],
+            "MainBundleName": "assets_yooasset_samples_space_shooter_gameres_entity_enemy_bullet.bundle",
+            "MainBundleSize": 4137,
+            "DependAssets": [
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EffectArt/fx_bolt_cyan_mat.mat",
+                    "AssetGUID": "63fe6ff9ab9e1433f8db4ebd940f2442"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EffectArt/fx_lazer_cyan_dff.tif",
+                    "AssetGUID": "6e3730451fa077346abd4ac642ea71d8"
+                }
+            ],
+            "DependBundles": [
+                "assets_yooasset_samples_space_shooter_gameres_effectart.bundle",
+                "unityshaders.bundle"
+            ]
+        },
+        {
+            "Address": "enemy_ship",
+            "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/Entity/enemy_ship.prefab",
+            "AssetGuid": "afc18fc39ade3744397c0c993b57be53",
+            "AssetTags": [],
+            "MainBundleName": "assets_yooasset_samples_space_shooter_gameres_entity_enemy_ship.bundle",
+            "MainBundleSize": 31674,
+            "DependAssets": [
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/Audio/sound_weapon_enemy.wav",
+                    "AssetGUID": "1be4472894949437694aead55c6da60f"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EffectArt/fx_enemyShip_engines_mat.mat",
+                    "AssetGUID": "1b4bad6cea5a94611b21f9757fe41444"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EffectArt/part_enginePulse_dff.tif",
+                    "AssetGUID": "eabb37cb6d738b443b398b701a64cd88"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EntityArt/vehicle_enemyShip/Materials/vehicle_enemyShip_glow_mat.mat",
+                    "AssetGUID": "d5e0dc11e0b5e17458ab0712b0e8e60a"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EntityArt/vehicle_enemyShip/Materials/vehicle_enemyShip_metal_mat.mat",
+                    "AssetGUID": "7105c44c7102c5241b81a59e723db653"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EntityArt/vehicle_enemyShip/vehicle_enemyShip.FBX",
+                    "AssetGUID": "9ddab293e2a8af3499dac05f5fd6169c"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EntityArt/vehicle_enemyShip/vehicle_enemyShip_glow_mat.mat",
+                    "AssetGUID": "1e0350b97c61bfb4a91c62d756d01727"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EntityArt/vehicle_enemyShip/vehicle_enemyShip_metal_mat.mat",
+                    "AssetGUID": "c547624e174de984882f0a14b4bb32e1"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EntityArt/vehicle_enemyShip/vehicle_enemyShip_nrm.tif",
+                    "AssetGUID": "6e023ca4283b3a7469cd61d24c83048c"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EntityArt/vehicle_enemyShip/vehicle_enemyShip_purple_dff.tif",
+                    "AssetGUID": "6e5d026bf0652ed4380f6a66f4aa26c5"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/SceneArt/cube_junkyard_sharp.cubemap",
+                    "AssetGUID": "f3a18a747c16a9b478bead78298b8258"
+                }
+            ],
+            "DependBundles": [
+                "assets_yooasset_samples_space_shooter_gameres_audio_sound_weapon_enemy.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_effectart.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_entityart_vehicle_enemyship.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_entityart_vehicle_enemyship_materials.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_sceneart.bundle",
+                "unityshaders.bundle"
+            ]
+        },
+        {
+            "Address": "player_bullet",
+            "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/Entity/player_bullet.prefab",
+            "AssetGuid": "f4ec271e525e14ca9927a07e6a2e153d",
+            "AssetTags": [],
+            "MainBundleName": "assets_yooasset_samples_space_shooter_gameres_entity_player_bullet.bundle",
+            "MainBundleSize": 4132,
+            "DependAssets": [
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EffectArt/fx_bolt_orange_mat.mat",
+                    "AssetGUID": "8e27380ee68aa4a219b4db9018e7da31"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EffectArt/fx_lazer_orange_dff.tif",
+                    "AssetGUID": "fd3cbf51780694849b9b019b36a3938e"
+                }
+            ],
+            "DependBundles": [
+                "assets_yooasset_samples_space_shooter_gameres_effectart.bundle",
+                "unityshaders.bundle"
+            ]
+        },
+        {
+            "Address": "player_ship",
+            "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/Entity/player_ship.prefab",
+            "AssetGuid": "738bdf56857a65f479c367c7b62c4ad7",
+            "AssetTags": [],
+            "MainBundleName": "assets_yooasset_samples_space_shooter_gameres_entity_player_ship.bundle",
+            "MainBundleSize": 31558,
+            "DependAssets": [
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/Audio/sound_weapon_player.wav",
+                    "AssetGUID": "bf75b984df8a84987bcf3a8bf6e2862d"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EffectArt/part_jet_core_dff.tif",
+                    "AssetGUID": "0963e6c65b2b1f74d9f455e21901e2dc"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EffectArt/part_jet_core_mat.mat",
+                    "AssetGUID": "c58c9afddbd36d14d837fa218d772996"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EffectArt/part_jet_flare_dff.tif",
+                    "AssetGUID": "2cb5eef4d7d7bf6459dd13a3f8d90246"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EffectArt/part_jet_flare_mat.mat",
+                    "AssetGUID": "a7b030cffa2dc44478c14e49a22771c2"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EntityArt/vehicle_playerShip/Materials/vehicle_playerShip_glass_mat.mat",
+                    "AssetGUID": "97b920c60e439174db7bd1bae8182029"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EntityArt/vehicle_playerShip/Materials/vehicle_playerShip_metal_mat.mat",
+                    "AssetGUID": "373a75d260f01d94d8cbd77c0c2405f4"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EntityArt/vehicle_playerShip/vehicle_playerShip.FBX",
+                    "AssetGUID": "d9808401c68af274a8edfbed3d1b53c7"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EntityArt/vehicle_playerShip/vehicle_playerShip_collider.FBX",
+                    "AssetGUID": "5282f20eba4d44213820e21af8481932"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EntityArt/vehicle_playerShip/vehicle_playerShip_glass_mat.mat",
+                    "AssetGUID": "f36c72c738c55f741afcd674a0b1245f"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EntityArt/vehicle_playerShip/vehicle_playerShip_metal_mat.mat",
+                    "AssetGUID": "8940b037a9b441c4cbd3d2b446838424"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EntityArt/vehicle_playerShip/vehicle_playerShip_orange_dff.tif",
+                    "AssetGUID": "4f688097e85071841a2c3ba165000c20"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EntityArt/vehicle_playerShip/vehicle_playerShip_orange_nrm.tif",
+                    "AssetGUID": "6db0c8354d868834abf29840037591b1"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/SceneArt/cube_junkyard_sharp.cubemap",
+                    "AssetGUID": "f3a18a747c16a9b478bead78298b8258"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/SceneArt/cube_junkyard_soft.cubemap",
+                    "AssetGUID": "92439ca99b5183e4b9ead41e36a0db40"
+                }
+            ],
+            "DependBundles": [
+                "assets_yooasset_samples_space_shooter_gameres_audio_sound_weapon_player.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_effectart.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_entityart_vehicle_playership.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_entityart_vehicle_playership_materials.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_sceneart.bundle",
+                "unityshaders.bundle"
+            ]
+        },
+        {
+            "Address": "scene_battle",
+            "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/Scene/scene_battle.unity",
+            "AssetGuid": "367249c8f14b3a041b2a5c9a2b7de7a5",
+            "AssetTags": [],
+            "MainBundleName": "assets_yooasset_samples_space_shooter_gameres_scene_scene_battle.bundle",
+            "MainBundleSize": 40091,
+            "DependAssets": [
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/Audio/music_background.wav",
+                    "AssetGUID": "7b04c59dd84f14039b601e1abbe7b884"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EffectArt/part_star_dff.tif",
+                    "AssetGUID": "1c89236d45255234ebd1d39657ff7e02"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EffectArt/part_star_mat.mat",
+                    "AssetGUID": "185f97f18bd603a478461ce9c08bd039"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/Scene/scene_battleSettings.lighting",
+                    "AssetGUID": "269b07723b31d484e85034b9691f5d05"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/SceneArt/tile_nebula_green_dff.mat",
+                    "AssetGUID": "955000b4d1441470e8cbf94f483228b5"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/SceneArt/tile_nebula_green_dff.tif",
+                    "AssetGUID": "71646ebaae78d43aeb8b53cacdb69671"
+                }
+            ],
+            "DependBundles": [
+                "assets_yooasset_samples_space_shooter_gameres_audio_music_background.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_effectart.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_sceneart.bundle",
+                "share_assets_yooasset_samples_space_shooter_gameres_scene.bundle",
+                "unityshaders.bundle"
+            ]
+        },
+        {
+            "Address": "scene_home",
+            "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/Scene/scene_home.unity",
+            "AssetGuid": "d1f972c576a5e20448964044e23ac974",
+            "AssetTags": [],
+            "MainBundleName": "assets_yooasset_samples_space_shooter_gameres_scene_scene_home.bundle",
+            "MainBundleSize": 99704,
+            "DependAssets": [
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/Scene/scene_homeSettings.lighting",
+                    "AssetGUID": "ce19ad4aed57dde42b11449845f36731"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/SceneArt/tile_nebula_green_dff.mat",
+                    "AssetGUID": "955000b4d1441470e8cbf94f483228b5"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/SceneArt/tile_nebula_green_dff.tif",
+                    "AssetGUID": "71646ebaae78d43aeb8b53cacdb69671"
+                }
+            ],
+            "DependBundles": [
+                "assets_yooasset_samples_space_shooter_gameres_sceneart.bundle",
+                "share_assets_yooasset_samples_space_shooter_gameres_scene.bundle",
+                "unityshaders.bundle"
+            ]
+        },
+        {
+            "Address": "UIBattle",
+            "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/UIPanel/UIBattle.prefab",
+            "AssetGuid": "dffa197b1a69704408cf9e2b16162c0e",
+            "AssetTags": [],
+            "MainBundleName": "assets_yooasset_samples_space_shooter_gameres_uipanel_uibattle.bundle",
+            "MainBundleSize": 12695,
+            "DependAssets": [
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/UIFont/RobotoCondensed-Bold.ttf",
+                    "AssetGUID": "b20f139c373fa4555a05cdd0036dfa44"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/UIPanelArt/UIBgEffect.anim",
+                    "AssetGUID": "dd12c3b484650fb4e8ad6463c61be1c9"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/UIPanelArt/UIBgEffect.controller",
+                    "AssetGUID": "421c063ced5a88441bf232f19be89c34"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/UISprite/atlas_icon/bullet.png",
+                    "AssetGUID": "df03a809a6ef80c4db762c7ca7a5b76d"
+                }
+            ],
+            "DependBundles": [
+                "assets_yooasset_samples_space_shooter_gameres_uifont.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_uipanelart.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_uisprite_atlas_icon.bundle"
+            ]
+        },
+        {
+            "Address": "UIHome",
+            "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/UIPanel/UIHome.prefab",
+            "AssetGuid": "f33f75c4ce22cf248abf851242ac4363",
+            "AssetTags": [],
+            "MainBundleName": "assets_yooasset_samples_space_shooter_gameres_uipanel_uihome.bundle",
+            "MainBundleSize": 11664,
+            "DependAssets": [
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/UIFont/RobotoCondensed-Bold.ttf",
+                    "AssetGUID": "b20f139c373fa4555a05cdd0036dfa44"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/UIPanelArt/LOGO.png",
+                    "AssetGUID": "42476ac708102b546a90a57a41da5aac"
+                }
+            ],
+            "DependBundles": [
+                "assets_yooasset_samples_space_shooter_gameres_uifont.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_uipanelart.bundle"
+            ]
+        },
+        {
+            "Address": "UILoading",
+            "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/UIPanel/UILoading.prefab",
+            "AssetGuid": "79ae622f4c23c47449fc3ea70abaca51",
+            "AssetTags": [],
+            "MainBundleName": "assets_yooasset_samples_space_shooter_gameres_uipanel_uiloading.bundle",
+            "MainBundleSize": 5080,
+            "DependAssets": [
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/UIFont/RobotoCondensed-Bold.ttf",
+                    "AssetGUID": "b20f139c373fa4555a05cdd0036dfa44"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/UIPanelArt/Space.jpg",
+                    "AssetGUID": "b76b8b216adf64f4bbdb78f7977f0310"
+                }
+            ],
+            "DependBundles": [
+                "assets_yooasset_samples_space_shooter_gameres_uifont.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_uipanelart.bundle"
+            ]
+        },
+        {
+            "Address": "atlas_frame",
+            "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/UISpriteAtlas/atlas_frame.spriteatlas",
+            "AssetGuid": "999da17edd2fbfe4496de3bbf2c182ec",
+            "AssetTags": [],
+            "MainBundleName": "assets_yooasset_samples_space_shooter_gameres_uispriteatlas_atlas_frame.bundle",
+            "MainBundleSize": 2087,
+            "DependAssets": [
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/UISprite/atlas_frame/frame.png",
+                    "AssetGUID": "ddd541edadc7b104393f8973da3a3f7f"
+                }
+            ],
+            "DependBundles": [
+                "assets_yooasset_samples_space_shooter_gameres_uisprite_atlas_frame.bundle"
+            ]
+        },
+        {
+            "Address": "atlas_icon",
+            "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/UISpriteAtlas/atlas_icon.spriteatlas",
+            "AssetGuid": "2a1b1891e0f61ff498a73d9ff86c26d7",
+            "AssetTags": [],
+            "MainBundleName": "assets_yooasset_samples_space_shooter_gameres_uispriteatlas_atlas_icon.bundle",
+            "MainBundleSize": 2154,
+            "DependAssets": [
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/UISprite/atlas_icon/bullet.png",
+                    "AssetGUID": "df03a809a6ef80c4db762c7ca7a5b76d"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/UISprite/atlas_icon/pause.png",
+                    "AssetGUID": "4a4f57d0157f22847a4ded65a053c673"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/UISprite/atlas_icon/rocket.png",
+                    "AssetGUID": "c482382f1e7052644b02887e710d6a5c"
+                }
+            ],
+            "DependBundles": [
+                "assets_yooasset_samples_space_shooter_gameres_uisprite_atlas_icon.bundle"
+            ]
+        }
+    ],
+    "BundleInfos": [
+        {
+            "BundleName": "assets_yooasset_samples_space_shooter_gameres_audio_music_background.bundle",
+            "FileName": "91cd98511d6e2d4c99073f37c1b0534b.bundle",
+            "FileHash": "91cd98511d6e2d4c99073f37c1b0534b",
+            "FileCrc": 529529410,
+            "FileSize": 279568,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundles": [],
+            "ReferenceBundles": [
+                "assets_yooasset_samples_space_shooter_gameres_scene_scene_battle.bundle"
+            ],
+            "BundleContents": [
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/Audio/music_background.wav",
+                    "AssetGUID": "7b04c59dd84f14039b601e1abbe7b884"
+                }
+            ]
+        },
+        {
+            "BundleName": "assets_yooasset_samples_space_shooter_gameres_audio_sound_explosion_asteroid.bundle",
+            "FileName": "90ef79312dd0b2ae35e3443c7076de85.bundle",
+            "FileHash": "90ef79312dd0b2ae35e3443c7076de85",
+            "FileCrc": 3266890962,
+            "FileSize": 150773,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundles": [],
+            "ReferenceBundles": [
+                "assets_yooasset_samples_space_shooter_gameres_effect_explosion_asteroid.bundle"
+            ],
+            "BundleContents": [
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/Audio/sound_explosion_asteroid.wav",
+                    "AssetGUID": "3dc7455402dfa462b89a4bbd513955e9"
+                }
+            ]
+        },
+        {
+            "BundleName": "assets_yooasset_samples_space_shooter_gameres_audio_sound_explosion_enemy.bundle",
+            "FileName": "b9a1c3607f41fc5810a716e3556c925b.bundle",
+            "FileHash": "b9a1c3607f41fc5810a716e3556c925b",
+            "FileCrc": 3266856444,
+            "FileSize": 175667,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundles": [],
+            "ReferenceBundles": [
+                "assets_yooasset_samples_space_shooter_gameres_effect_explosion_enemy.bundle"
+            ],
+            "BundleContents": [
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/Audio/sound_explosion_enemy.wav",
+                    "AssetGUID": "72e76810224064300b7d32e8322a5d12"
+                }
+            ]
+        },
+        {
+            "BundleName": "assets_yooasset_samples_space_shooter_gameres_audio_sound_explosion_player.bundle",
+            "FileName": "2e3a9fed101ef9056f2beaa69fc99d1d.bundle",
+            "FileHash": "2e3a9fed101ef9056f2beaa69fc99d1d",
+            "FileCrc": 2732187802,
+            "FileSize": 320654,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundles": [],
+            "ReferenceBundles": [
+                "assets_yooasset_samples_space_shooter_gameres_effect_explosion_player.bundle"
+            ],
+            "BundleContents": [
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/Audio/sound_explosion_player.wav",
+                    "AssetGUID": "a019ae3af8e864616b85773c509f5285"
+                }
+            ]
+        },
+        {
+            "BundleName": "assets_yooasset_samples_space_shooter_gameres_audio_sound_weapon_enemy.bundle",
+            "FileName": "f3250ce1229e408dc4ac7789dfc92c6e.bundle",
+            "FileHash": "f3250ce1229e408dc4ac7789dfc92c6e",
+            "FileCrc": 2109335614,
+            "FileSize": 52244,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundles": [],
+            "ReferenceBundles": [
+                "assets_yooasset_samples_space_shooter_gameres_entity_enemy_ship.bundle"
+            ],
+            "BundleContents": [
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/Audio/sound_weapon_enemy.wav",
+                    "AssetGUID": "1be4472894949437694aead55c6da60f"
+                }
+            ]
+        },
+        {
+            "BundleName": "assets_yooasset_samples_space_shooter_gameres_audio_sound_weapon_player.bundle",
+            "FileName": "712237cb6ac493d90b8805a8456b55c0.bundle",
+            "FileHash": "712237cb6ac493d90b8805a8456b55c0",
+            "FileCrc": 220269391,
+            "FileSize": 64964,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundles": [],
+            "ReferenceBundles": [
+                "assets_yooasset_samples_space_shooter_gameres_entity_player_ship.bundle"
+            ],
+            "BundleContents": [
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/Audio/sound_weapon_player.wav",
+                    "AssetGUID": "bf75b984df8a84987bcf3a8bf6e2862d"
+                }
+            ]
+        },
+        {
+            "BundleName": "assets_yooasset_samples_space_shooter_gameres_effect_engines_enemy.bundle",
+            "FileName": "12bf4251f128189a5452fa2198af1048.bundle",
+            "FileHash": "12bf4251f128189a5452fa2198af1048",
+            "FileCrc": 799813282,
+            "FileSize": 27835,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundles": [
+                "assets_yooasset_samples_space_shooter_gameres_effectart.bundle",
+                "unityshaders.bundle"
+            ],
+            "ReferenceBundles": [],
+            "BundleContents": [
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/Effect/engines_enemy.prefab",
+                    "AssetGUID": "93bdcaae53f95461785a8eeb8c01bc61"
+                }
+            ]
+        },
+        {
+            "BundleName": "assets_yooasset_samples_space_shooter_gameres_effect_engines_player.bundle",
+            "FileName": "4c1a11382dc2a396d3d8af4809f36784.bundle",
+            "FileHash": "4c1a11382dc2a396d3d8af4809f36784",
+            "FileCrc": 2997750940,
+            "FileSize": 28252,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundles": [
+                "assets_yooasset_samples_space_shooter_gameres_effectart.bundle",
+                "unityshaders.bundle"
+            ],
+            "ReferenceBundles": [],
+            "BundleContents": [
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/Effect/engines_player.prefab",
+                    "AssetGUID": "62ea8a5ca94c546f29ba6dea8f379a7b"
+                }
+            ]
+        },
+        {
+            "BundleName": "assets_yooasset_samples_space_shooter_gameres_effect_explosion_asteroid.bundle",
+            "FileName": "7f7ad6484ef192366aa729b48b420579.bundle",
+            "FileHash": "7f7ad6484ef192366aa729b48b420579",
+            "FileCrc": 481690706,
+            "FileSize": 31149,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundles": [
+                "assets_yooasset_samples_space_shooter_gameres_audio_sound_explosion_asteroid.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_effectart.bundle",
+                "unityshaders.bundle"
+            ],
+            "ReferenceBundles": [],
+            "BundleContents": [
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/Effect/explosion_asteroid.prefab",
+                    "AssetGUID": "a6d58f54ce5934781962a4f887e834f3"
+                }
+            ]
+        },
+        {
+            "BundleName": "assets_yooasset_samples_space_shooter_gameres_effect_explosion_enemy.bundle",
+            "FileName": "6d844d779747111a62df955dc46a8465.bundle",
+            "FileHash": "6d844d779747111a62df955dc46a8465",
+            "FileCrc": 3369929663,
+            "FileSize": 31410,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundles": [
+                "assets_yooasset_samples_space_shooter_gameres_audio_sound_explosion_enemy.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_effectart.bundle",
+                "unityshaders.bundle"
+            ],
+            "ReferenceBundles": [],
+            "BundleContents": [
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/Effect/explosion_enemy.prefab",
+                    "AssetGUID": "160925a6fe2664f2a978566b819f0af0"
+                }
+            ]
+        },
+        {
+            "BundleName": "assets_yooasset_samples_space_shooter_gameres_effect_explosion_player.bundle",
+            "FileName": "b2efbdc692829a08286e12e887400992.bundle",
+            "FileHash": "b2efbdc692829a08286e12e887400992",
+            "FileCrc": 4112005362,
+            "FileSize": 32044,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundles": [
+                "assets_yooasset_samples_space_shooter_gameres_audio_sound_explosion_player.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_effectart.bundle",
+                "unityshaders.bundle"
+            ],
+            "ReferenceBundles": [],
+            "BundleContents": [
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/Effect/explosion_player.prefab",
+                    "AssetGUID": "3455fe69f7ddc4604b95bf9b0a1e88d7"
+                }
+            ]
+        },
+        {
+            "BundleName": "assets_yooasset_samples_space_shooter_gameres_effectart.bundle",
+            "FileName": "c16d73f7c48315c5cc2c21748e6ea774.bundle",
+            "FileHash": "c16d73f7c48315c5cc2c21748e6ea774",
+            "FileCrc": 1433882979,
+            "FileSize": 54600,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundles": [
+                "unityshaders.bundle"
+            ],
+            "ReferenceBundles": [
+                "assets_yooasset_samples_space_shooter_gameres_effect_engines_enemy.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_effect_engines_player.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_effect_explosion_asteroid.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_effect_explosion_enemy.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_effect_explosion_player.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_entity_enemy_bullet.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_entity_enemy_ship.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_entity_player_bullet.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_entity_player_ship.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_scene_scene_battle.bundle"
+            ],
+            "BundleContents": [
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EffectArt/fx_bolt_cyan_mat.mat",
+                    "AssetGUID": "63fe6ff9ab9e1433f8db4ebd940f2442"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EffectArt/fx_bolt_orange_mat.mat",
+                    "AssetGUID": "8e27380ee68aa4a219b4db9018e7da31"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EffectArt/fx_enemyShip_engines_mat.mat",
+                    "AssetGUID": "1b4bad6cea5a94611b21f9757fe41444"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EffectArt/fx_lazer_cyan_dff.tif",
+                    "AssetGUID": "6e3730451fa077346abd4ac642ea71d8"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EffectArt/fx_lazer_orange_dff.tif",
+                    "AssetGUID": "fd3cbf51780694849b9b019b36a3938e"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EffectArt/part_blast_mat.mat",
+                    "AssetGUID": "1cfe02ffd0b74854ea5bcd1a3c63ac3c"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EffectArt/part_enginePulse_dff.tif",
+                    "AssetGUID": "eabb37cb6d738b443b398b701a64cd88"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EffectArt/part_flash_dff.tif",
+                    "AssetGUID": "3e504a46a8fcec34db3c4776530c6eb2"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EffectArt/part_glow_mat.mat",
+                    "AssetGUID": "0ed73dc47f4cb38489020d05e9f02c99"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EffectArt/part_jet_core_dff.tif",
+                    "AssetGUID": "0963e6c65b2b1f74d9f455e21901e2dc"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EffectArt/part_jet_core_mat.mat",
+                    "AssetGUID": "c58c9afddbd36d14d837fa218d772996"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EffectArt/part_jet_flare_dff.tif",
+                    "AssetGUID": "2cb5eef4d7d7bf6459dd13a3f8d90246"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EffectArt/part_jet_flare_mat.mat",
+                    "AssetGUID": "a7b030cffa2dc44478c14e49a22771c2"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EffectArt/part_shockwave_dff.tif",
+                    "AssetGUID": "04dbc0581071c254ea6564b2ff06ff9b"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EffectArt/part_shockwave_mat.mat",
+                    "AssetGUID": "1d46a17a95a444c08830612bc1146d1d"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EffectArt/part_spark_blue_mat.mat",
+                    "AssetGUID": "b0c7cf51d3fecb446ab93bf854419715"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EffectArt/part_spark_large_dff.tif",
+                    "AssetGUID": "7e91cd9bad7babf4b975882a4b7453cb"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EffectArt/part_spark_large_mat.mat",
+                    "AssetGUID": "97b1f8b25cca2bc458cb9d6127c8d186"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EffectArt/part_spark_small_dff.tif",
+                    "AssetGUID": "1478894bc9a1ed241b05b0862a7b8bce"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EffectArt/part_spark_white_mat.mat",
+                    "AssetGUID": "0f995b3145e0e7247a42da6cef1dbf23"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EffectArt/part_spark_yellow_mat.mat",
+                    "AssetGUID": "a23eef5e20ff8cb46adf33491fc443fb"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EffectArt/part_star_dff.tif",
+                    "AssetGUID": "1c89236d45255234ebd1d39657ff7e02"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EffectArt/part_star_mat.mat",
+                    "AssetGUID": "185f97f18bd603a478461ce9c08bd039"
+                }
+            ]
+        },
+        {
+            "BundleName": "assets_yooasset_samples_space_shooter_gameres_entity_asteroid01.bundle",
+            "FileName": "65046d1851a2d8d7826e8244192f79e1.bundle",
+            "FileHash": "65046d1851a2d8d7826e8244192f79e1",
+            "FileCrc": 1048457136,
+            "FileSize": 4063,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundles": [
+                "assets_yooasset_samples_space_shooter_gameres_entityart_prop_asteroid_01.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_entityart_prop_asteroid_01_materials.bundle",
+                "unityshaders.bundle"
+            ],
+            "ReferenceBundles": [],
+            "BundleContents": [
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/Entity/asteroid01.prefab",
+                    "AssetGUID": "7d5f7699d6d1d48e485ac71126e12061"
+                }
+            ]
+        },
+        {
+            "BundleName": "assets_yooasset_samples_space_shooter_gameres_entity_asteroid02.bundle",
+            "FileName": "e51e910f5b520729eb6e789b3cd1051f.bundle",
+            "FileHash": "e51e910f5b520729eb6e789b3cd1051f",
+            "FileCrc": 4141914401,
+            "FileSize": 4122,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundles": [
+                "assets_yooasset_samples_space_shooter_gameres_entityart_prop_asteroid_02.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_entityart_prop_asteroid_02_materials.bundle",
+                "unityshaders.bundle"
+            ],
+            "ReferenceBundles": [],
+            "BundleContents": [
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/Entity/asteroid02.prefab",
+                    "AssetGUID": "9143e2b62ad50488482f9b73672fc331"
+                }
+            ]
+        },
+        {
+            "BundleName": "assets_yooasset_samples_space_shooter_gameres_entity_asteroid03.bundle",
+            "FileName": "4d4886512ca3dcc3b68efa79ad01bb53.bundle",
+            "FileHash": "4d4886512ca3dcc3b68efa79ad01bb53",
+            "FileCrc": 3810522064,
+            "FileSize": 4095,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundles": [
+                "assets_yooasset_samples_space_shooter_gameres_entityart_prop_asteroid_03.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_entityart_prop_asteroid_03_materials.bundle",
+                "unityshaders.bundle"
+            ],
+            "ReferenceBundles": [],
+            "BundleContents": [
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/Entity/asteroid03.prefab",
+                    "AssetGUID": "834bfaee90a9d4e04b1e8c1ca22cc88e"
+                }
+            ]
+        },
+        {
+            "BundleName": "assets_yooasset_samples_space_shooter_gameres_entity_enemy_bullet.bundle",
+            "FileName": "b81b9444939be38f5bfc8125b4ec9d8f.bundle",
+            "FileHash": "b81b9444939be38f5bfc8125b4ec9d8f",
+            "FileCrc": 3963815133,
+            "FileSize": 4137,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundles": [
+                "assets_yooasset_samples_space_shooter_gameres_effectart.bundle",
+                "unityshaders.bundle"
+            ],
+            "ReferenceBundles": [],
+            "BundleContents": [
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/Entity/enemy_bullet.prefab",
+                    "AssetGUID": "11e27c26ac87b40f0a62ec40d7261989"
+                }
+            ]
+        },
+        {
+            "BundleName": "assets_yooasset_samples_space_shooter_gameres_entity_enemy_ship.bundle",
+            "FileName": "088cb4d22c2948a06769eeeb9794dcd3.bundle",
+            "FileHash": "088cb4d22c2948a06769eeeb9794dcd3",
+            "FileCrc": 1231751660,
+            "FileSize": 31674,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundles": [
+                "assets_yooasset_samples_space_shooter_gameres_audio_sound_weapon_enemy.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_effectart.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_entityart_vehicle_enemyship.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_entityart_vehicle_enemyship_materials.bundle",
+                "unityshaders.bundle"
+            ],
+            "ReferenceBundles": [],
+            "BundleContents": [
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/Entity/enemy_ship.prefab",
+                    "AssetGUID": "afc18fc39ade3744397c0c993b57be53"
+                }
+            ]
+        },
+        {
+            "BundleName": "assets_yooasset_samples_space_shooter_gameres_entity_player_bullet.bundle",
+            "FileName": "f0ba117a2500a0ee99d92bfc51e6c920.bundle",
+            "FileHash": "f0ba117a2500a0ee99d92bfc51e6c920",
+            "FileCrc": 3963361251,
+            "FileSize": 4132,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundles": [
+                "assets_yooasset_samples_space_shooter_gameres_effectart.bundle",
+                "unityshaders.bundle"
+            ],
+            "ReferenceBundles": [],
+            "BundleContents": [
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/Entity/player_bullet.prefab",
+                    "AssetGUID": "f4ec271e525e14ca9927a07e6a2e153d"
+                }
+            ]
+        },
+        {
+            "BundleName": "assets_yooasset_samples_space_shooter_gameres_entity_player_ship.bundle",
+            "FileName": "824cd74e910d48155fb73f733b5fd2e1.bundle",
+            "FileHash": "824cd74e910d48155fb73f733b5fd2e1",
+            "FileCrc": 2732473199,
+            "FileSize": 31558,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundles": [
+                "assets_yooasset_samples_space_shooter_gameres_audio_sound_weapon_player.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_effectart.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_entityart_vehicle_playership.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_entityart_vehicle_playership_materials.bundle",
+                "unityshaders.bundle"
+            ],
+            "ReferenceBundles": [],
+            "BundleContents": [
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/Entity/player_ship.prefab",
+                    "AssetGUID": "738bdf56857a65f479c367c7b62c4ad7"
+                }
+            ]
+        },
+        {
+            "BundleName": "assets_yooasset_samples_space_shooter_gameres_entityart_prop_asteroid_01.bundle",
+            "FileName": "9caecec8eb149c95ec01cad9ff889f5b.bundle",
+            "FileHash": "9caecec8eb149c95ec01cad9ff889f5b",
+            "FileCrc": 1008653000,
+            "FileSize": 154767,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundles": [
+                "assets_yooasset_samples_space_shooter_gameres_entityart_prop_asteroid_01_materials.bundle",
+                "unityshaders.bundle"
+            ],
+            "ReferenceBundles": [
+                "assets_yooasset_samples_space_shooter_gameres_entity_asteroid01.bundle"
+            ],
+            "BundleContents": [
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EntityArt/prop_asteroid_01/prop_asteroid_01.FBX",
+                    "AssetGUID": "baedbbad82997f445a8cb4da210404e0"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EntityArt/prop_asteroid_01/prop_asteroid_01_dff.tif",
+                    "AssetGUID": "ae6a7f967521769458b0913fa39caaf4"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EntityArt/prop_asteroid_01/prop_asteroid_01_mat.mat",
+                    "AssetGUID": "583ff7026dac91849b7c7b2468ba456b"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EntityArt/prop_asteroid_01/prop_asteroid_01_nrm.tif",
+                    "AssetGUID": "f6db5bbdfe0e9894798706814cd6b336"
+                }
+            ]
+        },
+        {
+            "BundleName": "assets_yooasset_samples_space_shooter_gameres_entityart_prop_asteroid_01_materials.bundle",
+            "FileName": "9c1df3074e09c3d6c0d8e3f1f04c8fbb.bundle",
+            "FileHash": "9c1df3074e09c3d6c0d8e3f1f04c8fbb",
+            "FileCrc": 389812280,
+            "FileSize": 2768,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundles": [
+                "unityshaders.bundle"
+            ],
+            "ReferenceBundles": [
+                "assets_yooasset_samples_space_shooter_gameres_entity_asteroid01.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_entityart_prop_asteroid_01.bundle"
+            ],
+            "BundleContents": [
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EntityArt/prop_asteroid_01/Materials/prop_asteroid_01_mat.mat",
+                    "AssetGUID": "7b85eb4e396d005439827d83d02f2b58"
+                }
+            ]
+        },
+        {
+            "BundleName": "assets_yooasset_samples_space_shooter_gameres_entityart_prop_asteroid_02.bundle",
+            "FileName": "477facd6bce03552d20fb0af6ab8ffe2.bundle",
+            "FileHash": "477facd6bce03552d20fb0af6ab8ffe2",
+            "FileCrc": 4149354975,
+            "FileSize": 142537,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundles": [
+                "assets_yooasset_samples_space_shooter_gameres_entityart_prop_asteroid_02_materials.bundle",
+                "unityshaders.bundle"
+            ],
+            "ReferenceBundles": [
+                "assets_yooasset_samples_space_shooter_gameres_entity_asteroid02.bundle"
+            ],
+            "BundleContents": [
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EntityArt/prop_asteroid_02/prop_asteroid_02.FBX",
+                    "AssetGUID": "9afa958d6d8235941b9badb42aae4370"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EntityArt/prop_asteroid_02/prop_asteroid_02_dff.tif",
+                    "AssetGUID": "ba157ba55f72c424a9e88f3c029997c4"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EntityArt/prop_asteroid_02/prop_asteroid_02_mat.mat",
+                    "AssetGUID": "578af1667322bab45b652b79a40bb4fb"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EntityArt/prop_asteroid_02/prop_asteroid_02_nrm.tif",
+                    "AssetGUID": "6d9b42ac01f24bf4d98923573f103575"
+                }
+            ]
+        },
+        {
+            "BundleName": "assets_yooasset_samples_space_shooter_gameres_entityart_prop_asteroid_02_materials.bundle",
+            "FileName": "1f161e92db4aefe8d6b4eff157fe65d5.bundle",
+            "FileHash": "1f161e92db4aefe8d6b4eff157fe65d5",
+            "FileCrc": 2503238626,
+            "FileSize": 2768,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundles": [
+                "unityshaders.bundle"
+            ],
+            "ReferenceBundles": [
+                "assets_yooasset_samples_space_shooter_gameres_entity_asteroid02.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_entityart_prop_asteroid_02.bundle"
+            ],
+            "BundleContents": [
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EntityArt/prop_asteroid_02/Materials/prop_asteroid_02_mat.mat",
+                    "AssetGUID": "e9dd46d4f887edc45973651b8b4eb652"
+                }
+            ]
+        },
+        {
+            "BundleName": "assets_yooasset_samples_space_shooter_gameres_entityart_prop_asteroid_03.bundle",
+            "FileName": "f466e6a6079dce393090bbd427b3d359.bundle",
+            "FileHash": "f466e6a6079dce393090bbd427b3d359",
+            "FileCrc": 2942864389,
+            "FileSize": 127314,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundles": [
+                "assets_yooasset_samples_space_shooter_gameres_entityart_prop_asteroid_03_materials.bundle",
+                "unityshaders.bundle"
+            ],
+            "ReferenceBundles": [
+                "assets_yooasset_samples_space_shooter_gameres_entity_asteroid03.bundle"
+            ],
+            "BundleContents": [
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EntityArt/prop_asteroid_03/prop_asteroid_03.FBX",
+                    "AssetGUID": "2768a9a4c8d289840918dcb879705893"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EntityArt/prop_asteroid_03/prop_asteroid_03_dff.tif",
+                    "AssetGUID": "836be25be3e1e8c41ae5545bc8a9a4d7"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EntityArt/prop_asteroid_03/prop_asteroid_03_mat.mat",
+                    "AssetGUID": "4c3865b2ac420cd46a9cde6ab468d016"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EntityArt/prop_asteroid_03/prop_asteroid_03_nrm.tif",
+                    "AssetGUID": "7eae0d2701845a54aa570b07c55dab44"
+                }
+            ]
+        },
+        {
+            "BundleName": "assets_yooasset_samples_space_shooter_gameres_entityart_prop_asteroid_03_materials.bundle",
+            "FileName": "9d161804e2db77f1fb2f28d8a27f7ffd.bundle",
+            "FileHash": "9d161804e2db77f1fb2f28d8a27f7ffd",
+            "FileCrc": 1241331164,
+            "FileSize": 2734,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundles": [
+                "unityshaders.bundle"
+            ],
+            "ReferenceBundles": [
+                "assets_yooasset_samples_space_shooter_gameres_entity_asteroid03.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_entityart_prop_asteroid_03.bundle"
+            ],
+            "BundleContents": [
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EntityArt/prop_asteroid_03/Materials/prop_asteroid_03_mat.mat",
+                    "AssetGUID": "ecb55b3c70ac62c4594bcaa8b6f2b836"
+                }
+            ]
+        },
+        {
+            "BundleName": "assets_yooasset_samples_space_shooter_gameres_entityart_vehicle_enemyship.bundle",
+            "FileName": "2299528b328f6e1954f92d1d239666ef.bundle",
+            "FileHash": "2299528b328f6e1954f92d1d239666ef",
+            "FileCrc": 1904320967,
+            "FileSize": 611754,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundles": [
+                "assets_yooasset_samples_space_shooter_gameres_entityart_vehicle_enemyship_materials.bundle",
+                "unityshaders.bundle"
+            ],
+            "ReferenceBundles": [
+                "assets_yooasset_samples_space_shooter_gameres_entity_enemy_ship.bundle"
+            ],
+            "BundleContents": [
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EntityArt/vehicle_enemyShip/vehicle_enemyShip.FBX",
+                    "AssetGUID": "9ddab293e2a8af3499dac05f5fd6169c"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EntityArt/vehicle_enemyShip/vehicle_enemyShip_glow_mat.mat",
+                    "AssetGUID": "1e0350b97c61bfb4a91c62d756d01727"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EntityArt/vehicle_enemyShip/vehicle_enemyShip_metal_mat.mat",
+                    "AssetGUID": "c547624e174de984882f0a14b4bb32e1"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EntityArt/vehicle_enemyShip/vehicle_enemyShip_nrm.tif",
+                    "AssetGUID": "6e023ca4283b3a7469cd61d24c83048c"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EntityArt/vehicle_enemyShip/vehicle_enemyShip_purple_dff.tif",
+                    "AssetGUID": "6e5d026bf0652ed4380f6a66f4aa26c5"
+                }
+            ]
+        },
+        {
+            "BundleName": "assets_yooasset_samples_space_shooter_gameres_entityart_vehicle_enemyship_materials.bundle",
+            "FileName": "e24a88dac40f390a5747698d62e477ac.bundle",
+            "FileHash": "e24a88dac40f390a5747698d62e477ac",
+            "FileCrc": 107231227,
+            "FileSize": 2863,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundles": [
+                "unityshaders.bundle"
+            ],
+            "ReferenceBundles": [
+                "assets_yooasset_samples_space_shooter_gameres_entity_enemy_ship.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_entityart_vehicle_enemyship.bundle"
+            ],
+            "BundleContents": [
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EntityArt/vehicle_enemyShip/Materials/vehicle_enemyShip_glow_mat.mat",
+                    "AssetGUID": "d5e0dc11e0b5e17458ab0712b0e8e60a"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EntityArt/vehicle_enemyShip/Materials/vehicle_enemyShip_metal_mat.mat",
+                    "AssetGUID": "7105c44c7102c5241b81a59e723db653"
+                }
+            ]
+        },
+        {
+            "BundleName": "assets_yooasset_samples_space_shooter_gameres_entityart_vehicle_playership.bundle",
+            "FileName": "c718494b341c6a7eecd5150fe9525f78.bundle",
+            "FileHash": "c718494b341c6a7eecd5150fe9525f78",
+            "FileCrc": 702562418,
+            "FileSize": 549926,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundles": [
+                "assets_yooasset_samples_space_shooter_gameres_entityart_vehicle_playership_materials.bundle",
+                "unityshaders.bundle"
+            ],
+            "ReferenceBundles": [
+                "assets_yooasset_samples_space_shooter_gameres_entity_player_ship.bundle"
+            ],
+            "BundleContents": [
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EntityArt/vehicle_playerShip/vehicle_playerShip.FBX",
+                    "AssetGUID": "d9808401c68af274a8edfbed3d1b53c7"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EntityArt/vehicle_playerShip/vehicle_playerShip_collider.FBX",
+                    "AssetGUID": "5282f20eba4d44213820e21af8481932"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EntityArt/vehicle_playerShip/vehicle_playerShip_glass_mat.mat",
+                    "AssetGUID": "f36c72c738c55f741afcd674a0b1245f"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EntityArt/vehicle_playerShip/vehicle_playerShip_metal_mat.mat",
+                    "AssetGUID": "8940b037a9b441c4cbd3d2b446838424"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EntityArt/vehicle_playerShip/vehicle_playerShip_orange_dff.tif",
+                    "AssetGUID": "4f688097e85071841a2c3ba165000c20"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EntityArt/vehicle_playerShip/vehicle_playerShip_orange_nrm.tif",
+                    "AssetGUID": "6db0c8354d868834abf29840037591b1"
+                }
+            ]
+        },
+        {
+            "BundleName": "assets_yooasset_samples_space_shooter_gameres_entityart_vehicle_playership_materials.bundle",
+            "FileName": "265f1f6875fb16b2611624d861e4c670.bundle",
+            "FileHash": "265f1f6875fb16b2611624d861e4c670",
+            "FileCrc": 4189519995,
+            "FileSize": 2836,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundles": [
+                "unityshaders.bundle"
+            ],
+            "ReferenceBundles": [
+                "assets_yooasset_samples_space_shooter_gameres_entity_player_ship.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_entityart_vehicle_playership.bundle"
+            ],
+            "BundleContents": [
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EntityArt/vehicle_playerShip/Materials/vehicle_playerShip_glass_mat.mat",
+                    "AssetGUID": "97b920c60e439174db7bd1bae8182029"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EntityArt/vehicle_playerShip/Materials/vehicle_playerShip_metal_mat.mat",
+                    "AssetGUID": "373a75d260f01d94d8cbd77c0c2405f4"
+                }
+            ]
+        },
+        {
+            "BundleName": "assets_yooasset_samples_space_shooter_gameres_scene_scene_battle.bundle",
+            "FileName": "71c6b4c20fe37cf8ad0370b3bb3758c4.bundle",
+            "FileHash": "71c6b4c20fe37cf8ad0370b3bb3758c4",
+            "FileCrc": 1963218706,
+            "FileSize": 40091,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundles": [
+                "assets_yooasset_samples_space_shooter_gameres_audio_music_background.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_effectart.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_sceneart.bundle",
+                "share_assets_yooasset_samples_space_shooter_gameres_scene.bundle",
+                "unityshaders.bundle"
+            ],
+            "ReferenceBundles": [],
+            "BundleContents": [
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/Scene/scene_battle.unity",
+                    "AssetGUID": "367249c8f14b3a041b2a5c9a2b7de7a5"
+                }
+            ]
+        },
+        {
+            "BundleName": "assets_yooasset_samples_space_shooter_gameres_scene_scene_home.bundle",
+            "FileName": "1dda1fe42ecb8a6f388205802a5a6a50.bundle",
+            "FileHash": "1dda1fe42ecb8a6f388205802a5a6a50",
+            "FileCrc": 4262232394,
+            "FileSize": 99704,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundles": [
+                "assets_yooasset_samples_space_shooter_gameres_sceneart.bundle",
+                "share_assets_yooasset_samples_space_shooter_gameres_scene.bundle",
+                "unityshaders.bundle"
+            ],
+            "ReferenceBundles": [],
+            "BundleContents": [
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/Scene/scene_home.unity",
+                    "AssetGUID": "d1f972c576a5e20448964044e23ac974"
+                }
+            ]
+        },
+        {
+            "BundleName": "assets_yooasset_samples_space_shooter_gameres_sceneart.bundle",
+            "FileName": "23aea80a38c02dc5c19b2b5e31701fb7.bundle",
+            "FileHash": "23aea80a38c02dc5c19b2b5e31701fb7",
+            "FileCrc": 1646988320,
+            "FileSize": 2083531,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundles": [
+                "unityshaders.bundle"
+            ],
+            "ReferenceBundles": [
+                "assets_yooasset_samples_space_shooter_gameres_scene_scene_battle.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_scene_scene_home.bundle"
+            ],
+            "BundleContents": [
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/SceneArt/cube_junkyard_sharp.cubemap",
+                    "AssetGUID": "f3a18a747c16a9b478bead78298b8258"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/SceneArt/cube_junkyard_soft.cubemap",
+                    "AssetGUID": "92439ca99b5183e4b9ead41e36a0db40"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/SceneArt/tile_nebula_green_dff.mat",
+                    "AssetGUID": "955000b4d1441470e8cbf94f483228b5"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/SceneArt/tile_nebula_green_dff.tif",
+                    "AssetGUID": "71646ebaae78d43aeb8b53cacdb69671"
+                }
+            ]
+        },
+        {
+            "BundleName": "assets_yooasset_samples_space_shooter_gameres_uifont.bundle",
+            "FileName": "acc6d099ea1a153750a3dab2b762f64d.bundle",
+            "FileHash": "acc6d099ea1a153750a3dab2b762f64d",
+            "FileCrc": 3689059562,
+            "FileSize": 104232,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundles": [],
+            "ReferenceBundles": [
+                "assets_yooasset_samples_space_shooter_gameres_uipanel_uibattle.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_uipanel_uihome.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_uipanel_uiloading.bundle"
+            ],
+            "BundleContents": [
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/UIFont/RobotoCondensed-Bold.ttf",
+                    "AssetGUID": "b20f139c373fa4555a05cdd0036dfa44"
+                }
+            ]
+        },
+        {
+            "BundleName": "assets_yooasset_samples_space_shooter_gameres_uipanel_uibattle.bundle",
+            "FileName": "3e4b88713f53521d17226dfa877fe839.bundle",
+            "FileHash": "3e4b88713f53521d17226dfa877fe839",
+            "FileCrc": 306167065,
+            "FileSize": 12695,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundles": [
+                "assets_yooasset_samples_space_shooter_gameres_uifont.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_uipanelart.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_uisprite_atlas_icon.bundle"
+            ],
+            "ReferenceBundles": [],
+            "BundleContents": [
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/UIPanel/UIBattle.prefab",
+                    "AssetGUID": "dffa197b1a69704408cf9e2b16162c0e"
+                }
+            ]
+        },
+        {
+            "BundleName": "assets_yooasset_samples_space_shooter_gameres_uipanel_uihome.bundle",
+            "FileName": "6ea45ab29d4b1625cff7c3e32bae209d.bundle",
+            "FileHash": "6ea45ab29d4b1625cff7c3e32bae209d",
+            "FileCrc": 1341868104,
+            "FileSize": 11664,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundles": [
+                "assets_yooasset_samples_space_shooter_gameres_uifont.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_uipanelart.bundle"
+            ],
+            "ReferenceBundles": [],
+            "BundleContents": [
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/UIPanel/UIHome.prefab",
+                    "AssetGUID": "f33f75c4ce22cf248abf851242ac4363"
+                }
+            ]
+        },
+        {
+            "BundleName": "assets_yooasset_samples_space_shooter_gameres_uipanel_uiloading.bundle",
+            "FileName": "45f7816cda0c91983fb61df0a72d2855.bundle",
+            "FileHash": "45f7816cda0c91983fb61df0a72d2855",
+            "FileCrc": 265674181,
+            "FileSize": 5080,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundles": [
+                "assets_yooasset_samples_space_shooter_gameres_uifont.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_uipanelart.bundle"
+            ],
+            "ReferenceBundles": [],
+            "BundleContents": [
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/UIPanel/UILoading.prefab",
+                    "AssetGUID": "79ae622f4c23c47449fc3ea70abaca51"
+                }
+            ]
+        },
+        {
+            "BundleName": "assets_yooasset_samples_space_shooter_gameres_uipanelart.bundle",
+            "FileName": "dc81102c9a5fd1c7dfbe3e4e2a697769.bundle",
+            "FileHash": "dc81102c9a5fd1c7dfbe3e4e2a697769",
+            "FileCrc": 3417145686,
+            "FileSize": 1511568,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundles": [],
+            "ReferenceBundles": [
+                "assets_yooasset_samples_space_shooter_gameres_uipanel_uibattle.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_uipanel_uihome.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_uipanel_uiloading.bundle"
+            ],
+            "BundleContents": [
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/UIPanelArt/LOGO.png",
+                    "AssetGUID": "42476ac708102b546a90a57a41da5aac"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/UIPanelArt/Space.jpg",
+                    "AssetGUID": "b76b8b216adf64f4bbdb78f7977f0310"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/UIPanelArt/UIBgEffect.anim",
+                    "AssetGUID": "dd12c3b484650fb4e8ad6463c61be1c9"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/UIPanelArt/UIBgEffect.controller",
+                    "AssetGUID": "421c063ced5a88441bf232f19be89c34"
+                }
+            ]
+        },
+        {
+            "BundleName": "assets_yooasset_samples_space_shooter_gameres_uisprite_atlas_frame.bundle",
+            "FileName": "5ffce41add58700f73658b83f663edfe.bundle",
+            "FileHash": "5ffce41add58700f73658b83f663edfe",
+            "FileCrc": 3185058861,
+            "FileSize": 234337,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundles": [],
+            "ReferenceBundles": [
+                "assets_yooasset_samples_space_shooter_gameres_uispriteatlas_atlas_frame.bundle"
+            ],
+            "BundleContents": [
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/UISprite/atlas_frame/frame.png",
+                    "AssetGUID": "ddd541edadc7b104393f8973da3a3f7f"
+                }
+            ]
+        },
+        {
+            "BundleName": "assets_yooasset_samples_space_shooter_gameres_uisprite_atlas_icon.bundle",
+            "FileName": "43f949901f14f9d8e95f3b3d55100b97.bundle",
+            "FileHash": "43f949901f14f9d8e95f3b3d55100b97",
+            "FileCrc": 1908501159,
+            "FileSize": 404644,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundles": [],
+            "ReferenceBundles": [
+                "assets_yooasset_samples_space_shooter_gameres_uipanel_uibattle.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_uispriteatlas_atlas_icon.bundle"
+            ],
+            "BundleContents": [
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/UISprite/atlas_icon/bullet.png",
+                    "AssetGUID": "df03a809a6ef80c4db762c7ca7a5b76d"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/UISprite/atlas_icon/pause.png",
+                    "AssetGUID": "4a4f57d0157f22847a4ded65a053c673"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/UISprite/atlas_icon/rocket.png",
+                    "AssetGUID": "c482382f1e7052644b02887e710d6a5c"
+                }
+            ]
+        },
+        {
+            "BundleName": "assets_yooasset_samples_space_shooter_gameres_uispriteatlas_atlas_frame.bundle",
+            "FileName": "075875e1379210b9958c88145f3a5268.bundle",
+            "FileHash": "075875e1379210b9958c88145f3a5268",
+            "FileCrc": 1593841830,
+            "FileSize": 2087,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundles": [
+                "assets_yooasset_samples_space_shooter_gameres_uisprite_atlas_frame.bundle"
+            ],
+            "ReferenceBundles": [],
+            "BundleContents": [
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/UISpriteAtlas/atlas_frame.spriteatlas",
+                    "AssetGUID": "999da17edd2fbfe4496de3bbf2c182ec"
+                }
+            ]
+        },
+        {
+            "BundleName": "assets_yooasset_samples_space_shooter_gameres_uispriteatlas_atlas_icon.bundle",
+            "FileName": "d2497b529f45b90e638caea37f428de8.bundle",
+            "FileHash": "d2497b529f45b90e638caea37f428de8",
+            "FileCrc": 3588934723,
+            "FileSize": 2154,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundles": [
+                "assets_yooasset_samples_space_shooter_gameres_uisprite_atlas_icon.bundle"
+            ],
+            "ReferenceBundles": [],
+            "BundleContents": [
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/UISpriteAtlas/atlas_icon.spriteatlas",
+                    "AssetGUID": "2a1b1891e0f61ff498a73d9ff86c26d7"
+                }
+            ]
+        },
+        {
+            "BundleName": "share_assets_yooasset_samples_space_shooter_gameres_scene.bundle",
+            "FileName": "27ed58b0bfb9d866d17d734180ea9ab5.bundle",
+            "FileHash": "27ed58b0bfb9d866d17d734180ea9ab5",
+            "FileCrc": 601553992,
+            "FileSize": 1500,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundles": [],
+            "ReferenceBundles": [
+                "assets_yooasset_samples_space_shooter_gameres_scene_scene_battle.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_scene_scene_home.bundle"
+            ],
+            "BundleContents": [
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/Scene/scene_battleSettings.lighting",
+                    "AssetGUID": "269b07723b31d484e85034b9691f5d05"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/Scene/scene_homeSettings.lighting",
+                    "AssetGUID": "ce19ad4aed57dde42b11449845f36731"
+                }
+            ]
+        },
+        {
+            "BundleName": "unityshaders.bundle",
+            "FileName": "cb3abec029a25bee6c53d0c666f072c5.bundle",
+            "FileHash": "cb3abec029a25bee6c53d0c666f072c5",
+            "FileCrc": 464064038,
+            "FileSize": 81175,
+            "Encrypted": false,
+            "Tags": [],
+            "DependBundles": [],
+            "ReferenceBundles": [
+                "assets_yooasset_samples_space_shooter_gameres_effect_engines_enemy.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_effect_engines_player.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_effect_explosion_asteroid.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_effect_explosion_enemy.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_effect_explosion_player.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_effectart.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_entity_asteroid01.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_entity_asteroid02.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_entity_asteroid03.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_entity_enemy_bullet.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_entity_enemy_ship.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_entity_player_bullet.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_entity_player_ship.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_entityart_prop_asteroid_01.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_entityart_prop_asteroid_01_materials.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_entityart_prop_asteroid_02.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_entityart_prop_asteroid_02_materials.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_entityart_prop_asteroid_03.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_entityart_prop_asteroid_03_materials.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_entityart_vehicle_enemyship.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_entityart_vehicle_enemyship_materials.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_entityart_vehicle_playership.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_entityart_vehicle_playership_materials.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_scene_scene_battle.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_scene_scene_home.bundle",
+                "assets_yooasset_samples_space_shooter_gameres_sceneart.bundle"
+            ],
+            "BundleContents": [
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/Shader/UnlitShader.shader",
+                    "AssetGUID": "e1f5153da774c754aa283cf23fd64d56"
+                },
+                {
+                    "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/ShaderVariants/MyShaderVariants.shadervariants",
+                    "AssetGUID": "0a3518773db16c946878fee24c0bf860"
+                }
+            ]
+        }
+    ],
+    "IndependentAssets": [
+        {
+            "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/EntityArt/vehicle_enemyShip/vehicle_enemyShip_red_dff.tif",
+            "AssetGuid": "f27de5de4aa7d8c448ba881f0277d947",
+            "AssetType": "UnityEngine.Texture2D",
+            "FileSize": 721060
+        },
+        {
+            "AssetPath": "Assets/YooAsset/Samples/Space Shooter/GameRes/UIFont/LICENSE.txt",
+            "AssetGuid": "b8784b247b090471695b945937cf5a6b",
+            "AssetType": "UnityEngine.TextAsset",
+            "FileSize": 11358
+        }
+    ]
+}
